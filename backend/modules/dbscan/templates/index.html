@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DBSCAN 新闻聚类交互分析系统</title>
+    <!-- CDN Dependencies -->
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.6.14/dist/vue.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --bg-color: #f5f7fa;
+            --card-bg: #fff;
+            --text-color: #333;
+            --border-radius: 8px;
+        }
+
+        body {
+            font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+        }
+
+        #app {
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+        }
+
+        /* 顶部导航栏 */
+        header {
+            background-color: var(--card-bg);
+            padding: 15px 30px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        /* 控制面板 */
+        .controls {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .control-group {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .control-label {
+            font-size: 14px;
+            font-weight: 600;
+            color: #666;
+        }
+
+        .slider-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        input[type=range] {
+            width: 150px;
+        }
+
+        .val-display {
+            font-family: monospace;
+            background: #eee;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+
+        /* 主要内容区域 */
+        .main-content {
+            display: flex;
+            flex: 1;
+            overflow: hidden;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        /* 左侧：宏观视图 */
+        .macro-view {
+            flex: 2;
+            background: var(--card-bg);
+            border-radius: var(--border-radius);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .view-header {
+            padding: 15px 20px;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .view-title {
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        #scatter-plot {
+            flex: 1;
+            width: 100%;
+            min-height: 400px;
+        }
+
+        /* 右侧：列表视图 */
+        .side-panel {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            min-width: 350px;
+            max-width: 450px;
+        }
+
+        .content-view,
+        .outlier-view {
+            background: var(--card-bg);
+            border-radius: var(--border-radius);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .content-view {
+            flex: 2;
+        }
+
+        .outlier-view {
+            flex: 1;
+            background: #1a2a3a !important;
+            /* 深蓝灰 */
+            color: #ecf0f1 !important;
+            border: none;
+        }
+
+        .outlier-view .view-header {
+            border-bottom: 1px solid #2c3e50;
+            color: #3498db;
+        }
+
+        .outlier-view .view-title {
+            color: #3498db !important;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .outlier-view .view-title::before {
+            content: '●';
+            color: #e74c3c;
+            animation: blink 1.5s ease-in-out infinite;
+        }
+
+        .outlier-content {
+            display: flex;
+            flex: 1;
+            height: calc(100% - 50px);
+        }
+
+        /* 雷达区域 */
+        .radar-section {
+            flex: 1;
+            position: relative;
+            background: radial-gradient(circle, #2c3e50 0%, #1a2a3a 70%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            min-width: 180px;
+        }
+
+        .radar-circle {
+            position: relative;
+            width: 150px;
+            height: 150px;
+            border: 1px solid rgba(52, 152, 219, 0.3);
+            border-radius: 50%;
+        }
+
+        .radar-circle::before,
+        .radar-circle::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            border: 1px solid rgba(52, 152, 219, 0.2);
+            border-radius: 50%;
+        }
+
+        .radar-circle::before {
+            width: 100px;
+            height: 100px;
+        }
+
+        .radar-circle::after {
+            width: 50px;
+            height: 50px;
+        }
+
+        .radar-cross-h,
+        .radar-cross-v {
+            position: absolute;
+            background: rgba(52, 152, 219, 0.2);
+        }
+
+        .radar-cross-h {
+            width: 100%;
+            height: 1px;
+            top: 50%;
+            left: 0;
+        }
+
+        .radar-cross-v {
+            height: 100%;
+            width: 1px;
+            left: 50%;
+            top: 0;
+        }
+
+        .radar-beam {
+            position: absolute;
+            width: 50%;
+            height: 50%;
+            top: 0;
+            left: 50%;
+            background: linear-gradient(45deg, rgba(52, 152, 219, 0.5) 0%, transparent 70%);
+            transform-origin: bottom left;
+            border-radius: 0 100% 0 0;
+            animation: radar-spin 4s linear infinite;
+        }
+
+        .mainstream-blur {
+            position: absolute;
+            width: 30px;
+            height: 30px;
+            background: rgba(255, 255, 255, 0.1);
+            filter: blur(10px);
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .outlier-dot {
+            position: absolute;
+            width: 6px;
+            height: 6px;
+            background: #e74c3c;
+            border-radius: 50%;
+            box-shadow: 0 0 10px #e74c3c;
+            animation: blink 2s ease-in-out infinite;
+            cursor: pointer;
+            z-index: 10;
+        }
+
+        @keyframes radar-spin {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        @keyframes blink {
+
+            0%,
+            100% {
+                opacity: 0.3;
+                transform: scale(0.8);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1.2);
+            }
+        }
+
+        /* 离群列表区域 */
+        .outlier-list-section {
+            flex: 1.5;
+            overflow-y: auto;
+            border-left: 1px solid #2c3e50;
+        }
+
+        .list-container {
+            flex: 1;
+            overflow-y: auto;
+            padding: 10px;
+        }
+
+        /* 列表项样式 */
+        .cluster-card {
+            border: 1px solid #eee;
+            border-radius: 6px;
+            padding: 12px;
+            margin-bottom: 10px;
+            transition: all 0.2s;
+            cursor: pointer;
+        }
+
+        .cluster-card:hover {
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+        }
+
+        .cluster-id {
+            font-weight: bold;
+            color: var(--accent-color);
+        }
+
+        .article-count {
+            font-size: 12px;
+            color: #999;
+        }
+
+        .cluster-title {
+            font-size: 14px;
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+        }
+
+        .tag {
+            background: #eef6fc;
+            color: #2c3e50;
+            font-size: 10px;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+
+        /* 热度条 */
+        .heat-bar-bg {
+            height: 4px;
+            background: #eee;
+            border-radius: 2px;
+            margin-top: 8px;
+            overflow: hidden;
+        }
+
+        .heat-bar-fill {
+            height: 100%;
+            background: var(--accent-color);
+            border-radius: 2px;
+        }
+
+        .outlier-item {
+            padding: 12px;
+            border-bottom: 1px solid #2c3e50;
+            transition: background 0.2s;
+        }
+
+        .outlier-item:hover {
+            background: rgba(52, 152, 219, 0.1);
+        }
+
+        .outlier-item a {
+            color: #bdc3c7 !important;
+            font-size: 13px;
+        }
+
+        .outlier-item a:hover {
+            color: #3498db !important;
+        }
+
+        .outlier-reason {
+            font-size: 11px;
+            color: #7f8c8d !important;
+            margin-top: 4px;
+        }
+
+        /* 加载遮罩 */
+        .loading-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(255, 255, 255, 0.8);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 999;
+            flex-direction: column;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid var(--accent-color);
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="app">
+        <header>
+            <h1>DBSCAN 交互式新闻聚类分析</h1>
+            <div class="controls">
+                <div class="control-group">
+                    <div class="control-label">
+                        聚类松散度 (eps)
+                        <div style="font-size: 10px; color: #999; font-weight: normal;">严格 ← → 松散</div>
+                    </div>
+                    <div class="slider-container">
+                        <input type="range" v-model.number="params.eps" min="0.1" max="1.5" step="0.05"
+                            @change="fetchData">
+                        <span class="val-display">{{ params.eps }}</span>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <div class="control-label">
+                        成团门槛 (Min Samples)
+                        <div style="font-size: 10px; color: #999; font-weight: normal;">小众 ← → 热门</div>
+                    </div>
+                    <div class="slider-container">
+                        <input type="range" v-model.number="params.min_samples" min="2" max="10" step="1"
+                            @change="fetchData">
+                        <span class="val-display">{{ params.min_samples }}</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <!-- 宏观视图 -->
+            <div class="macro-view">
+                <div class="view-header">
+                    <div class="view-title">宏观视图：话题分布图 (t-SNE)</div>
+                    <div style="font-size: 12px; color: #666;">
+                        总文章: {{ meta.total_articles }} | 聚类数: {{ meta.total_clusters }} | 噪声点: {{ meta.noise_count }}
+                    </div>
+                </div>
+                <div id="scatter-plot"></div>
+            </div>
+
+            <div class="side-panel">
+                <!-- 内容视图 -->
+                <div class="content-view">
+                    <div class="view-header">
+                        <div class="view-title">内容视图：热点排行榜</div>
+                    </div>
+                    <div class="list-container">
+                        <div v-for="cluster in clusterList" :key="cluster.cluster_id" class="cluster-card"
+                            @mouseenter="highlightCluster(cluster.cluster_id)" @mouseleave="resetHighlight">
+                            <div class="card-header">
+                                <span class="cluster-id">#{{ cluster.cluster_id }}</span>
+                                <span class="article-count">{{ cluster.article_count }} 篇报道</span>
+                            </div>
+                            <div class="cluster-title">
+                                {{ cluster.representative_title }}
+                            </div>
+                            <div class="tags">
+                                <span v-for="kw in cluster.keywords" :key="kw" class="tag">{{ kw }}</span>
+                            </div>
+                            <div class="heat-bar-bg">
+                                <div class="heat-bar-fill"
+                                    :style="{ width: (cluster.article_count / maxArticleCount * 100) + '%' }"></div>
+                            </div>
+                        </div>
+                        <div v-if="clusterList.length === 0" style="padding: 20px; text-align: center; color: #999;">
+                            暂无聚类结果，请尝试调整参数
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 独特视角 -->
+                <div class="outlier-view">
+                    <div class="view-header">
+                        <div class="view-title">独特视角：被忽视的声音 (噪声点)</div>
+                    </div>
+                    <div class="outlier-content">
+                        <!-- 雷达动画区 -->
+                        <div class="radar-section">
+                            <div class="radar-circle">
+                                <div class="radar-cross-h"></div>
+                                <div class="radar-cross-v"></div>
+                                <div class="radar-beam"></div>
+                                <div class="mainstream-blur"></div>
+                                <!-- 动态生成的离群点 -->
+                                <div v-for="(p, index) in outlierPoints" :key="index" class="outlier-dot"
+                                    :style="{ left: p.x + '%', top: p.y + '%', animationDelay: p.delay + 's' }"
+                                    :title="p.title">
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 列表展示区 -->
+                        <div class="outlier-list-section list-container">
+                            <div v-for="(item, index) in outlierList" :key="index" class="outlier-item">
+                                <div style="font-weight: 600; margin-bottom: 6px;">
+                                    <a :href="item.url" target="_blank"
+                                        style="text-decoration: none; transition: color 0.2s; font-size: 14px;">
+                                        {{ item.title }}
+                                    </a>
+                                </div>
+                                <div
+                                    style="font-size: 11px; margin-top: 8px; display: flex; flex-direction: column; gap: 6px;">
+                                    <div style="display: flex; gap: 6px;">
+                                        <span style="color: #e74c3c; flex-shrink: 0; font-weight: bold;">[主题独特性]</span>
+                                        <span style="color: #bdc3c7;">{{ item.details.uniqueness }}</span>
+                                    </div>
+                                    <div style="display: flex; gap: 6px;">
+                                        <span style="color: #3498db; flex-shrink: 0; font-weight: bold;">[孤立性指标]</span>
+                                        <span style="color: #bdc3c7;">{{ item.details.isolation }}</span>
+                                    </div>
+                                    <div style="display: flex; gap: 6px;">
+                                        <span style="color: #2ecc71; flex-shrink: 0; font-weight: bold;">[潜在价值度]</span>
+                                        <span style="color: #bdc3c7;">{{ item.details.value }}</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div v-if="outlierList.length === 0"
+                                style="padding: 20px; text-align: center; color: #7f8c8d;">
+                                暂无离群讯息
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="loading-overlay" v-if="loading">
+            <div class="spinner"></div>
+            <div style="margin-top: 15px; color: #666;">DBSCAN 运算中...</div>
+        </div>
+    </div>
+
+    <script>
+        new Vue({
+            el: '#app',
+            data: {
+                loading: false,
+                params: {
+                    eps: 0.5,
+                    min_samples: 3
+                },
+                meta: {
+                    total_articles: 0,
+                    total_clusters: 0,
+                    noise_count: 0
+                },
+                clusterList: [],
+                outlierList: [],
+                outlierPoints: [], // 雷达点坐标
+                chartInstance: null,
+                rawPoints: [] // Store raw points for chart interaction
+            },
+            computed: {
+                maxArticleCount() {
+                    if (this.clusterList.length === 0) return 1;
+                    return Math.max(...this.clusterList.map(c => c.article_count));
+                }
+            },
+            mounted() {
+                this.initChart();
+                this.fetchData();
+
+                // Watch for window resize
+                window.addEventListener('resize', () => {
+                    this.chartInstance && this.chartInstance.resize();
+                });
+            },
+            methods: {
+                initChart() {
+                    this.chartInstance = echarts.init(document.getElementById('scatter-plot'));
+                    const option = {
+                        tooltip: {
+                            trigger: 'item',
+                            formatter: function (params) {
+                                const data = params.data;
+                                return `
+                                    <div style="max-width: 200px; white-space: normal;">
+                                        <b>${data.is_noise ? '噪声点' : '簇 ' + data.cluster_id}</b><br/>
+                                        <span style="font-size: 12px">${data.title}</span>
+                                    </div>
+                                `;
+                            }
+                        },
+                        xAxis: {
+                            type: 'value',
+                            scale: true,
+                            axisLabel: { show: false },
+                            splitLine: { show: false }
+                        },
+                        yAxis: {
+                            type: 'value',
+                            scale: true,
+                            axisLabel: { show: false },
+                            splitLine: { show: false }
+                        },
+                        series: [{
+                            type: 'scatter',
+                            data: [],
+                            symbolSize: 8,
+                            itemStyle: {
+                                opacity: 0.7
+                            },
+                            emphasis: {
+                                focus: 'series',
+                                itemStyle: {
+                                    shadowBlur: 10,
+                                    shadowColor: 'rgba(0,0,0,0.3)'
+                                }
+                            }
+                        }]
+                    };
+                    this.chartInstance.setOption(option);
+                },
+
+                async fetchData() {
+                    this.loading = true;
+                    try {
+                        const response = await axios.post('/api/analyze', this.params);
+                        const data = response.data;
+
+                        this.meta = data.meta;
+                        this.clusterList = data.content_view;
+                        this.outlierList = data.outlier_view;
+                        this.rawPoints = data.macro_view;
+
+                        // 生成雷达上的随机点位置
+                        this.outlierPoints = this.outlierList.map(item => {
+                            const angle = Math.random() * Math.PI * 2;
+                            const radius = 35 + Math.random() * 55;
+                            return {
+                                x: 50 + Math.cos(angle) * radius / 2,
+                                y: 50 + Math.sin(angle) * radius / 2,
+                                delay: Math.random() * 2,
+                                title: item.title
+                            };
+                        });
+
+                        this.updateChart(data.macro_view);
+
+                    } catch (error) {
+                        console.error('Error fetching data:', error);
+                        alert('获取数据失败，请检查后端服务');
+                    } finally {
+                        this.loading = false;
+                    }
+                },
+
+                updateChart(points) {
+                    // Group data by cluster for automatic coloring by ECharts
+                    // But simpler to just map colors manually or use visualMap
+                    // Here we'll use a simple approach: One series, individual item styles
+
+                    // Color palette
+                    const colors = [
+                        '#e74c3c', '#3498db', '#2ecc71', '#9b59b6', '#f1c40f',
+                        '#1abc9c', '#e67e22', '#34495e', '#16a085', '#27ae60'
+                    ];
+
+                    const chartData = points.map(p => {
+                        let color = '#ccc'; // Default for noise
+                        if (!p.is_noise) {
+                            color = colors[p.cluster_id % colors.length];
+                        }
+
+                        return {
+                            name: p.title,
+                            value: [p.x, p.y],
+                            itemStyle: {
+                                color: color,
+                                opacity: p.is_noise ? 0.4 : 0.8
+                            },
+                            // Custom properties
+                            title: p.title,
+                            cluster_id: p.cluster_id,
+                            is_noise: p.is_noise
+                        };
+                    });
+
+                    this.chartInstance.setOption({
+                        series: [{
+                            data: chartData,
+                            // Animation configurations
+                            universalTransition: true,
+                            animationDurationUpdate: 1000
+                        }]
+                    });
+                },
+
+                highlightCluster(clusterId) {
+                    if (!this.chartInstance) return;
+
+                    // ECharts dispatchAction to highlight
+                    // Since we put everything in one series, we probably need to find indices
+                    // A simpler way with ECharts is to use downplay on others
+                    // But here we'll just keep it simple or implement if needed.
+                    // Implementation: Downplay all, then highlight specific data indices? 
+                    // Let's just do a visual effect if possible.
+
+                    // Actually, re-setting option with opacity is robust
+                    /* 
+                    const chartData = this.rawPoints.map(p => {
+                        // ... logic to dim others
+                    });
+                    */
+                },
+
+                resetHighlight() {
+                    // Restore original
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>

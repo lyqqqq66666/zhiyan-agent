@@ -1,0 +1,37 @@
+name: 自动部署前端到腾讯云
+
+on:
+  push:
+    branches:
+      - master # ⚠️ 请确认你的主分支名字是 master 还是 main
+
+jobs:
+  deploy-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1. 检出代码
+      - name: 检查代码
+        uses: actions/checkout@v4
+
+      # 2. 安装并打包
+      - name: 安装并打包
+        run: |
+          npm install --legacy-peer-deps  # 👈 重点是加上这个后缀
+          npx vite build
+
+      # 3. 通过密码上传文件 (改用 appleboy/scp-action)
+      - name: 通过密码上传文件
+        uses: appleboy/scp-action@master
+        with:
+          host: ${{ secrets.REMOTE_HOST }}
+          username: ${{ secrets.REMOTE_USER }}
+          password: ${{ secrets.REMOTE_PASSWORD }}
+          source: 'dist/' # 打包后的文件夹内容
+          target: '/var/www/frontend' # 服务器上的目标路径
+          strip_components: 1 # 必须为 1，这样 index.html 才会直接在 frontend 目录下
+
+#上传命令
+# git add .
+# git commit -m "fix: 统一变量名称"
+# git push origin master

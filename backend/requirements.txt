@@ -1,0 +1,79 @@
+# 知砚 Agent 核心依赖（分阶段安装）
+# 阶段1：核心框架 + API 客户端（纯 Python / 有预编译 wheel）
+
+# === 核心框架 ===
+fastapi>=0.122
+uvicorn>=0.38
+starlette>=0.50
+SQLAlchemy>=2.0
+PyMySQL>=1.1
+pydantic>=2.12
+python-dotenv>=1.2
+python-multipart>=0.0.21
+
+# === LangChain & LangGraph ===
+langchain>=1.2
+langchain-core>=1.2
+langchain-text-splitters>=1.1
+langgraph>=1.0
+langgraph-prebuilt>=1.0
+langsmith>=0.7
+
+# === LLM API ===
+litellm>=1.82
+openai>=2.9
+dashscope>=1.25
+
+# === 向量数据库 ===
+chromadb>=1.4
+
+# === 文本处理 ===
+jieba>=0.42
+Whoosh>=2.7
+
+# === 网络请求 ===
+httpx>=0.28
+aiohttp>=3.13
+requests>=2.32
+
+# === 数据分析 ===
+pandas>=2.3
+numpy>=2.2
+scikit-learn>=1.8
+scipy>=1.16
+statsmodels>=0.14
+matplotlib>=3.10
+seaborn>=0.13
+networkx>=3.6
+
+# === AI/ML ===
+torch>=2.2
+transformers>=4.57
+sentence-transformers>=5.2
+huggingface-hub>=0.36
+
+# === 文档解析 ===
+PyMuPDF>=1.26
+python-docx>=1.2
+beautifulsoup4>=4.14
+lxml>=6.0
+
+# === 图像处理（不锁版本，用预编译 wheel）===
+pillow>=12.1
+opencv-python-headless>=4.10
+
+# === 工具库 ===
+pyyaml>=6.0
+rich>=14.3
+tqdm>=4.67
+joblib>=1.5
+python-dateutil>=2.9
+python-bidi>=0.6
+shapely>=2.1
+schedule>=1.2
+apscheduler>=3.11
+selenium>=4.39
+nltk>=3.9
+wordcloud>=1.9
+scikit-image>=0.26
+easyocr>=1.7

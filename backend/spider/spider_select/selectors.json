@@ -1,0 +1,64 @@
+{
+  "people_cpc": [
+    "div.show_text"
+  ],
+  "cnn_edition": [
+    "div.article__content-container"
+  ],
+  "fmprc": [
+    "div.news-main"
+  ],
+  "war_gov": [
+    "div.body",
+    "div.inside.ntext",
+    "div.content.content-wrap"
+  ],
+  "rand_org": [
+    "div.body-text",
+    "article.blog",
+    "main#page-content"
+  ],
+  "people_military": [
+    "div.rm_txt_con",
+    "div.rm_txt_con.cf",
+    "div.col.col-1.fl"
+  ],
+  "stats_gov": [
+    "div.txt-content",
+    "div.mobile-news-content",
+    "div.detail-text-content"
+  ],
+  "pbc_gov": [
+    "div#zoom",
+    "td.content",
+    "div#zoom p"
+  ],
+  "chinadaily": [
+    "div#Content",
+    "div.lft_art",
+    "div.article-body",
+    "article",
+    "div.content"
+  ],
+  "chinadaily_china_japan": [
+    "div#Content",
+    "div.lft_art",
+    "div.article-body",
+    "article",
+    "div.content"
+  ],
+  "chinadaily_china_africa": [
+    "div#Content",
+    "div.lft_art",
+    "div.article-body",
+    "article",
+    "div.content"
+  ],
+  "chinadaily_china_us": [
+    "div#Content",
+    "div.lft_art",
+    "div.article-body",
+    "article",
+    "div.content"
+  ]
+}

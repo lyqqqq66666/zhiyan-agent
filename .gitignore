@@ -1,0 +1,48 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+*.egg
+venv/
+.env
+.matplotlib_cache/
+
+# === Node ===
+node_modules/
+dist/
+.vite/
+
+# === IDE ===
+.vscode/
+.idea/
+.DS_Store
+
+# === 项目特定 ===
+backend/.matplotlib_cache/
+backend/logs/
+*.log
+vector_db/
+tmp/
+
+# === 大型模型文件 ===
+*.safetensors
+*.pth
+*.ckpt
+*.h5
+*.pb
+*.onnx
+backend/modules/emotion/Sentiment_Analysis_Project/local_model/
+
+# === 敏感信息 ===
+*.key
+*.pem
+.env.local
+config/local_*.py
+
+# === 测试报告 ===
+test-reports/
+coverage/
+
+# === 大体积演示素材 ===
+frontend/public/about-zhiyan/cases/*.mp4

@@ -1,0 +1,71 @@
+# 知砚 Agent 核心依赖（不含 opencv/easyocr，先装这些）
+
+# === 核心框架 ===
+fastapi
+uvicorn
+starlette
+SQLAlchemy
+PyMySQL
+pydantic
+python-dotenv
+python-multipart
+
+# === LangChain & LangGraph ===
+langchain
+langchain-core
+langchain-text-splitters
+langgraph
+langgraph-prebuilt
+langsmith
+
+# === LLM API ===
+litellm
+openai
+dashscope
+
+# === 向量数据库 ===
+chromadb
+
+# === 文本处理 ===
+jieba
+Whoosh
+
+# === 网络请求 ===
+httpx
+aiohttp
+requests
+
+# === 数据分析 ===
+pandas
+numpy
+scikit-learn
+scipy
+statsmodels
+matplotlib
+seaborn
+networkx
+
+# === AI/ML ===
+transformers
+sentence-transformers
+huggingface-hub
+tiktoken
+
+# === 文档解析 ===
+PyMuPDF
+python-docx
+beautifulsoup4
+lxml
+
+# === 工具库 ===
+pyyaml
+rich
+tqdm
+joblib
+python-dateutil
+python-bidi
+shapely
+schedule
+apscheduler
+nltk
+pillow

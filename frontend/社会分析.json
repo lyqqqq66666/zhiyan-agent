@@ -1,0 +1,3805 @@
+{
+  "status": "success",
+  "analysis_id": null,
+  "data": {
+    "title": "语义共现网络结构分析",
+    "mode": "balanced",
+    "detected_domain": "general",
+    "nodes": [
+      {
+        "name": "绿色",
+        "symbolSize": 26.27,
+        "value": 0.01907,
+        "category": 0,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 5,
+          "frequency": 26,
+          "pagerank": 0.01907,
+          "community": 0,
+          "community_topic": "现代化 / 绿色 / 世界",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 3,
+          "all_article_ids": [5, 42, 28],
+          "article_files": ["5", "42", "28"],
+          "article_titles": [
+            "高质量建设国家生态文明试验区",
+            "“今天的中国，明天的世界”缘何出现",
+            "从历史中汲取智慧，在合作中扩大共识（大使随笔）"
+          ],
+          "articles": [
+            {
+              "file": "5",
+              "title": "高质量建设国家生态文明试验区",
+              "count": 21
+            },
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 16
+            },
+            {
+              "file": "28",
+              "title": "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "文明",
+        "symbolSize": 33.48,
+        "value": 0.032262,
+        "category": 2,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 5,
+          "frequency": 22,
+          "pagerank": 0.032262,
+          "community": 2,
+          "community_topic": "文明 / 生态 / 试验区",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 3,
+          "all_article_ids": [5, 42, 27],
+          "article_files": ["5", "42", "27"],
+          "article_titles": [
+            "高质量建设国家生态文明试验区",
+            "“今天的中国，明天的世界”缘何出现",
+            "中国记协举办新闻茶座 聚焦百年变局与当前中国外交"
+          ],
+          "articles": [
+            {
+              "file": "5",
+              "title": "高质量建设国家生态文明试验区",
+              "count": 29
+            },
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 4
+            },
+            {
+              "file": "27",
+              "title": "中国记协举办新闻茶座 聚焦百年变局与当前中国外交",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "现代化",
+        "symbolSize": 36.18,
+        "value": 0.037195,
+        "category": 0,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 8,
+          "frequency": 33,
+          "pagerank": 0.037195,
+          "community": 0,
+          "community_topic": "现代化 / 绿色 / 世界",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 6,
+          "all_article_ids": [42, 26, 5, 6, 43, 37],
+          "article_files": ["42", "26", "5", "6", "43", "37"],
+          "article_titles": [
+            "“今天的中国，明天的世界”缘何出现",
+            "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+            "高质量建设国家生态文明试验区",
+            "“中国是我的‘第二故乡’”（缘启中国）",
+            "“中国为各国发展繁荣提供宝贵机遇”",
+            "维护全球粮食安全的中国智慧（国际论坛）"
+          ],
+          "articles": [
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 26
+            },
+            {
+              "file": "26",
+              "title": "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+              "count": 6
+            },
+            {
+              "file": "5",
+              "title": "高质量建设国家生态文明试验区",
+              "count": 4
+            },
+            {
+              "file": "6",
+              "title": "“中国是我的‘第二故乡’”（缘启中国）",
+              "count": 2
+            },
+            {
+              "file": "43",
+              "title": "“中国为各国发展繁荣提供宝贵机遇”",
+              "count": 1
+            },
+            {
+              "file": "37",
+              "title": "维护全球粮食安全的中国智慧（国际论坛）",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "隧道",
+        "symbolSize": 30.45,
+        "value": 0.026712,
+        "category": 3,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 17,
+          "pagerank": 0.026712,
+          "community": 3,
+          "community_topic": "隧道 / 天山 / 胜利",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 1,
+          "all_article_ids": [36],
+          "article_files": ["36"],
+          "article_titles": ["长隧短打，五十二个月贯通（创新故事）"],
+          "articles": [
+            {
+              "file": "36",
+              "title": "长隧短打，五十二个月贯通（创新故事）",
+              "count": 20
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "经验",
+        "symbolSize": 22.82,
+        "value": 0.012761,
+        "category": 0,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 15,
+          "pagerank": 0.012761,
+          "community": 0,
+          "community_topic": "现代化 / 绿色 / 世界",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 4,
+          "all_article_ids": [42, 37, 43, 6],
+          "article_files": ["42", "37", "43", "6"],
+          "article_titles": [
+            "“今天的中国，明天的世界”缘何出现",
+            "维护全球粮食安全的中国智慧（国际论坛）",
+            "“中国为各国发展繁荣提供宝贵机遇”",
+            "“中国是我的‘第二故乡’”（缘启中国）"
+          ],
+          "articles": [
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 11
+            },
+            {
+              "file": "37",
+              "title": "维护全球粮食安全的中国智慧（国际论坛）",
+              "count": 2
+            },
+            {
+              "file": "43",
+              "title": "“中国为各国发展繁荣提供宝贵机遇”",
+              "count": 1
+            },
+            {
+              "file": "6",
+              "title": "“中国是我的‘第二故乡’”（缘启中国）",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "双方",
+        "symbolSize": 31.3,
+        "value": 0.028264,
+        "category": 4,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 14,
+          "pagerank": 0.028264,
+          "community": 4,
+          "community_topic": "中加 / 双方 / 历史",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 2,
+          "all_article_ids": [28, 43],
+          "article_files": ["28", "43"],
+          "article_titles": [
+            "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+            "“中国为各国发展繁荣提供宝贵机遇”"
+          ],
+          "articles": [
+            {
+              "file": "28",
+              "title": "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+              "count": 14
+            },
+            {
+              "file": "43",
+              "title": "“中国为各国发展繁荣提供宝贵机遇”",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "cooperation",
+        "symbolSize": 26.98,
+        "value": 0.020364,
+        "category": 5,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 5,
+          "frequency": 16,
+          "pagerank": 0.020364,
+          "community": 5,
+          "community_topic": "china / wang / africa",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 4,
+          "all_article_ids": [29, 31, 30, 32],
+          "article_files": ["29", "31", "30", "32"],
+          "article_titles": [
+            "FM's Africa visit reaffirms commitment",
+            "China to speed up zero-tariff steps for African exports in Lesotho",
+            "China ready to work with South Africa against law of the jungle",
+            "Wang Yi reaffirms China's support for Somalia"
+          ],
+          "articles": [
+            {
+              "file": "29",
+              "title": "FM's Africa visit reaffirms commitment",
+              "count": 8
+            },
+            {
+              "file": "31",
+              "title": "China to speed up zero-tariff steps for African exports in Lesotho",
+              "count": 4
+            },
+            {
+              "file": "30",
+              "title": "China ready to work with South Africa against law of the jungle",
+              "count": 2
+            },
+            {
+              "file": "32",
+              "title": "Wang Yi reaffirms China's support for Somalia",
+              "count": 2
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "建设",
+        "symbolSize": 27.38,
+        "value": 0.021096,
+        "category": 2,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 5,
+          "frequency": 45,
+          "pagerank": 0.021096,
+          "community": 2,
+          "community_topic": "文明 / 生态 / 试验区",
+          "is_priority": false,
+          "is_blacklist": true,
+          "article_count": 7,
+          "all_article_ids": [5, 26, 36, 42, 25, 24, 28],
+          "article_files": ["5", "26", "36", "42", "25", "24", "28"],
+          "article_titles": [
+            "高质量建设国家生态文明试验区",
+            "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+            "长隧短打，五十二个月贯通（创新故事）",
+            "“今天的中国，明天的世界”缘何出现",
+            "中企参建的非洲最大机场开工",
+            "不贪胜，方致远（人民论坛）",
+            "从历史中汲取智慧，在合作中扩大共识（大使随笔）"
+          ],
+          "articles": [
+            {
+              "file": "5",
+              "title": "高质量建设国家生态文明试验区",
+              "count": 22
+            },
+            {
+              "file": "26",
+              "title": "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+              "count": 18
+            },
+            {
+              "file": "36",
+              "title": "长隧短打，五十二个月贯通（创新故事）",
+              "count": 10
+            },
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 3
+            },
+            {
+              "file": "25",
+              "title": "中企参建的非洲最大机场开工",
+              "count": 2
+            },
+            {
+              "file": "24",
+              "title": "不贪胜，方致远（人民论坛）",
+              "count": 1
+            },
+            {
+              "file": "28",
+              "title": "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "中国",
+        "symbolSize": 70.0,
+        "value": 0.099045,
+        "category": 0,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 17,
+          "frequency": 149,
+          "pagerank": 0.099045,
+          "community": 0,
+          "community_topic": "现代化 / 绿色 / 世界",
+          "is_priority": false,
+          "is_blacklist": true,
+          "article_count": 11,
+          "all_article_ids": [42, 6, 37, 43, 28, 7, 26, 5, 24, 25, 27],
+          "article_files": ["42", "6", "37", "43", "28", "7", "26", "5"],
+          "article_titles": [
+            "“今天的中国，明天的世界”缘何出现",
+            "“中国是我的‘第二故乡’”（缘启中国）",
+            "维护全球粮食安全的中国智慧（国际论坛）",
+            "“中国为各国发展繁荣提供宝贵机遇”",
+            "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+            "“中国行动对促进世界和平发展具有重要意义”",
+            "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+            "高质量建设国家生态文明试验区"
+          ],
+          "articles": [
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 79
+            },
+            {
+              "file": "6",
+              "title": "“中国是我的‘第二故乡’”（缘启中国）",
+              "count": 38
+            },
+            {
+              "file": "37",
+              "title": "维护全球粮食安全的中国智慧（国际论坛）",
+              "count": 20
+            },
+            {
+              "file": "43",
+              "title": "“中国为各国发展繁荣提供宝贵机遇”",
+              "count": 16
+            },
+            {
+              "file": "28",
+              "title": "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+              "count": 13
+            },
+            {
+              "file": "7",
+              "title": "“中国行动对促进世界和平发展具有重要意义”",
+              "count": 7
+            },
+            {
+              "file": "26",
+              "title": "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+              "count": 4
+            },
+            {
+              "file": "5",
+              "title": "高质量建设国家生态文明试验区",
+              "count": 4
+            }
+          ],
+          "more_article_count": 3
+        }
+      },
+      {
+        "name": "倡议",
+        "symbolSize": 24.2,
+        "value": 0.015282,
+        "category": 1,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 1,
+          "frequency": 14,
+          "pagerank": 0.015282,
+          "community": 1,
+          "community_topic": "全球 / 倡议 / 贡献",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 3,
+          "all_article_ids": [7, 27, 43],
+          "article_files": ["7", "27", "43"],
+          "article_titles": [
+            "“中国行动对促进世界和平发展具有重要意义”",
+            "中国记协举办新闻茶座 聚焦百年变局与当前中国外交",
+            "“中国为各国发展繁荣提供宝贵机遇”"
+          ],
+          "articles": [
+            {
+              "file": "7",
+              "title": "“中国行动对促进世界和平发展具有重要意义”",
+              "count": 15
+            },
+            {
+              "file": "27",
+              "title": "中国记协举办新闻茶座 聚焦百年变局与当前中国外交",
+              "count": 4
+            },
+            {
+              "file": "43",
+              "title": "“中国为各国发展繁荣提供宝贵机遇”",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "人类",
+        "symbolSize": 20.55,
+        "value": 0.008603,
+        "category": 0,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 2,
+          "frequency": 16,
+          "pagerank": 0.008603,
+          "community": 0,
+          "community_topic": "现代化 / 绿色 / 世界",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 4,
+          "all_article_ids": [42, 7, 6, 27],
+          "article_files": ["42", "7", "6", "27"],
+          "article_titles": [
+            "“今天的中国，明天的世界”缘何出现",
+            "“中国行动对促进世界和平发展具有重要意义”",
+            "“中国是我的‘第二故乡’”（缘启中国）",
+            "中国记协举办新闻茶座 聚焦百年变局与当前中国外交"
+          ],
+          "articles": [
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 12
+            },
+            {
+              "file": "7",
+              "title": "“中国行动对促进世界和平发展具有重要意义”",
+              "count": 3
+            },
+            {
+              "file": "6",
+              "title": "“中国是我的‘第二故乡’”（缘启中国）",
+              "count": 2
+            },
+            {
+              "file": "27",
+              "title": "中国记协举办新闻茶座 聚焦百年变局与当前中国外交",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "试验区",
+        "symbolSize": 28.34,
+        "value": 0.022848,
+        "category": 2,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 17,
+          "pagerank": 0.022848,
+          "community": 2,
+          "community_topic": "文明 / 生态 / 试验区",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 1,
+          "all_article_ids": [5],
+          "article_files": ["5"],
+          "article_titles": ["高质量建设国家生态文明试验区"],
+          "articles": [
+            {
+              "file": "5",
+              "title": "高质量建设国家生态文明试验区",
+              "count": 17
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "农业",
+        "symbolSize": 21.46,
+        "value": 0.010276,
+        "category": 0,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 13,
+          "pagerank": 0.010276,
+          "community": 0,
+          "community_topic": "现代化 / 绿色 / 世界",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 4,
+          "all_article_ids": [37, 6, 7, 24],
+          "article_files": ["37", "6", "7", "24"],
+          "article_titles": [
+            "维护全球粮食安全的中国智慧（国际论坛）",
+            "“中国是我的‘第二故乡’”（缘启中国）",
+            "“中国行动对促进世界和平发展具有重要意义”",
+            "不贪胜，方致远（人民论坛）"
+          ],
+          "articles": [
+            {
+              "file": "37",
+              "title": "维护全球粮食安全的中国智慧（国际论坛）",
+              "count": 13
+            },
+            {
+              "file": "6",
+              "title": "“中国是我的‘第二故乡’”（缘启中国）",
+              "count": 1
+            },
+            {
+              "file": "7",
+              "title": "“中国行动对促进世界和平发展具有重要意义”",
+              "count": 1
+            },
+            {
+              "file": "24",
+              "title": "不贪胜，方致远（人民论坛）",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "somalia",
+        "symbolSize": 21.66,
+        "value": 0.010634,
+        "category": 5,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 7,
+          "pagerank": 0.010634,
+          "community": 5,
+          "community_topic": "china / wang / africa",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 1,
+          "all_article_ids": [32],
+          "article_files": ["32"],
+          "article_titles": ["Wang Yi reaffirms China's support for Somalia"],
+          "articles": [
+            {
+              "file": "32",
+              "title": "Wang Yi reaffirms China's support for Somalia",
+              "count": 10
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "发展",
+        "symbolSize": 49.32,
+        "value": 0.061227,
+        "category": 0,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 10,
+          "frequency": 107,
+          "pagerank": 0.061227,
+          "community": 0,
+          "community_topic": "现代化 / 绿色 / 世界",
+          "is_priority": false,
+          "is_blacklist": true,
+          "article_count": 11,
+          "all_article_ids": [42, 5, 43, 6, 24, 26, 28, 37, 7, 27, 36],
+          "article_files": ["42", "5", "43", "6", "24", "26", "28", "37"],
+          "article_titles": [
+            "“今天的中国，明天的世界”缘何出现",
+            "高质量建设国家生态文明试验区",
+            "“中国为各国发展繁荣提供宝贵机遇”",
+            "“中国是我的‘第二故乡’”（缘启中国）",
+            "不贪胜，方致远（人民论坛）",
+            "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+            "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+            "维护全球粮食安全的中国智慧（国际论坛）"
+          ],
+          "articles": [
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 44
+            },
+            {
+              "file": "5",
+              "title": "高质量建设国家生态文明试验区",
+              "count": 37
+            },
+            {
+              "file": "43",
+              "title": "“中国为各国发展繁荣提供宝贵机遇”",
+              "count": 18
+            },
+            {
+              "file": "6",
+              "title": "“中国是我的‘第二故乡’”（缘启中国）",
+              "count": 13
+            },
+            {
+              "file": "24",
+              "title": "不贪胜，方致远（人民论坛）",
+              "count": 9
+            },
+            {
+              "file": "26",
+              "title": "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+              "count": 8
+            },
+            {
+              "file": "28",
+              "title": "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+              "count": 8
+            },
+            {
+              "file": "37",
+              "title": "维护全球粮食安全的中国智慧（国际论坛）",
+              "count": 7
+            }
+          ],
+          "more_article_count": 3
+        }
+      },
+      {
+        "name": "天山",
+        "symbolSize": 29.5,
+        "value": 0.024968,
+        "category": 3,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 17,
+          "pagerank": 0.024968,
+          "community": 3,
+          "community_topic": "隧道 / 天山 / 胜利",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 1,
+          "all_article_ids": [36],
+          "article_files": ["36"],
+          "article_titles": ["长隧短打，五十二个月贯通（创新故事）"],
+          "articles": [
+            {
+              "file": "36",
+              "title": "长隧短打，五十二个月贯通（创新故事）",
+              "count": 21
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "人民",
+        "symbolSize": 21.41,
+        "value": 0.010183,
+        "category": 0,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 16,
+          "pagerank": 0.010183,
+          "community": 0,
+          "community_topic": "现代化 / 绿色 / 世界",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 6,
+          "all_article_ids": [5, 6, 42, 7, 26, 28],
+          "article_files": ["5", "6", "42", "7", "26", "28"],
+          "article_titles": [
+            "高质量建设国家生态文明试验区",
+            "“中国是我的‘第二故乡’”（缘启中国）",
+            "“今天的中国，明天的世界”缘何出现",
+            "“中国行动对促进世界和平发展具有重要意义”",
+            "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+            "从历史中汲取智慧，在合作中扩大共识（大使随笔）"
+          ],
+          "articles": [
+            {
+              "file": "5",
+              "title": "高质量建设国家生态文明试验区",
+              "count": 7
+            },
+            {
+              "file": "6",
+              "title": "“中国是我的‘第二故乡’”（缘启中国）",
+              "count": 4
+            },
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 4
+            },
+            {
+              "file": "7",
+              "title": "“中国行动对促进世界和平发展具有重要意义”",
+              "count": 2
+            },
+            {
+              "file": "26",
+              "title": "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+              "count": 2
+            },
+            {
+              "file": "28",
+              "title": "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+              "count": 2
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "历史",
+        "symbolSize": 23.63,
+        "value": 0.014235,
+        "category": 4,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 2,
+          "frequency": 14,
+          "pagerank": 0.014235,
+          "community": 4,
+          "community_topic": "中加 / 双方 / 历史",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 4,
+          "all_article_ids": [42, 28, 37, 43],
+          "article_files": ["42", "28", "37", "43"],
+          "article_titles": [
+            "“今天的中国，明天的世界”缘何出现",
+            "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+            "维护全球粮食安全的中国智慧（国际论坛）",
+            "“中国为各国发展繁荣提供宝贵机遇”"
+          ],
+          "articles": [
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 6
+            },
+            {
+              "file": "28",
+              "title": "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+              "count": 5
+            },
+            {
+              "file": "37",
+              "title": "维护全球粮食安全的中国智慧（国际论坛）",
+              "count": 2
+            },
+            {
+              "file": "43",
+              "title": "“中国为各国发展繁荣提供宝贵机遇”",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "政治",
+        "symbolSize": 20.0,
+        "value": 0.007602,
+        "category": 0,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 12,
+          "pagerank": 0.007602,
+          "community": 0,
+          "community_topic": "现代化 / 绿色 / 世界",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 5,
+          "all_article_ids": [26, 6, 43, 7, 42],
+          "article_files": ["26", "6", "43", "7", "42"],
+          "article_titles": [
+            "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+            "“中国是我的‘第二故乡’”（缘启中国）",
+            "“中国为各国发展繁荣提供宝贵机遇”",
+            "“中国行动对促进世界和平发展具有重要意义”",
+            "“今天的中国，明天的世界”缘何出现"
+          ],
+          "articles": [
+            {
+              "file": "26",
+              "title": "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+              "count": 10
+            },
+            {
+              "file": "6",
+              "title": "“中国是我的‘第二故乡’”（缘启中国）",
+              "count": 2
+            },
+            {
+              "file": "43",
+              "title": "“中国为各国发展繁荣提供宝贵机遇”",
+              "count": 1
+            },
+            {
+              "file": "7",
+              "title": "“中国行动对促进世界和平发展具有重要意义”",
+              "count": 1
+            },
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "lesotho",
+        "symbolSize": 22.48,
+        "value": 0.012133,
+        "category": 5,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 8,
+          "pagerank": 0.012133,
+          "community": 5,
+          "community_topic": "china / wang / africa",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 2,
+          "all_article_ids": [31, 29],
+          "article_files": ["31", "29"],
+          "article_titles": [
+            "China to speed up zero-tariff steps for African exports in Lesotho",
+            "FM's Africa visit reaffirms commitment"
+          ],
+          "articles": [
+            {
+              "file": "31",
+              "title": "China to speed up zero-tariff steps for African exports in Lesotho",
+              "count": 9
+            },
+            {
+              "file": "29",
+              "title": "FM's Africa visit reaffirms commitment",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "he",
+        "symbolSize": 25.47,
+        "value": 0.017609,
+        "category": 5,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 5,
+          "frequency": 12,
+          "pagerank": 0.017609,
+          "community": 5,
+          "community_topic": "china / wang / africa",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 4,
+          "all_article_ids": [29, 30, 31, 32],
+          "article_files": ["29", "30", "31", "32"],
+          "article_titles": [
+            "FM's Africa visit reaffirms commitment",
+            "China ready to work with South Africa against law of the jungle",
+            "China to speed up zero-tariff steps for African exports in Lesotho",
+            "Wang Yi reaffirms China's support for Somalia"
+          ],
+          "articles": [
+            {
+              "file": "29",
+              "title": "FM's Africa visit reaffirms commitment",
+              "count": 4
+            },
+            {
+              "file": "30",
+              "title": "China ready to work with South Africa against law of the jungle",
+              "count": 3
+            },
+            {
+              "file": "31",
+              "title": "China to speed up zero-tariff steps for African exports in Lesotho",
+              "count": 3
+            },
+            {
+              "file": "32",
+              "title": "Wang Yi reaffirms China's support for Somalia",
+              "count": 2
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "china-africa",
+        "symbolSize": 22.58,
+        "value": 0.01232,
+        "category": 5,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 11,
+          "pagerank": 0.01232,
+          "community": 5,
+          "community_topic": "china / wang / africa",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 4,
+          "all_article_ids": [29, 30, 31, 32],
+          "article_files": ["29", "30", "31", "32"],
+          "article_titles": [
+            "FM's Africa visit reaffirms commitment",
+            "China ready to work with South Africa against law of the jungle",
+            "China to speed up zero-tariff steps for African exports in Lesotho",
+            "Wang Yi reaffirms China's support for Somalia"
+          ],
+          "articles": [
+            {
+              "file": "29",
+              "title": "FM's Africa visit reaffirms commitment",
+              "count": 8
+            },
+            {
+              "file": "30",
+              "title": "China ready to work with South Africa against law of the jungle",
+              "count": 2
+            },
+            {
+              "file": "31",
+              "title": "China to speed up zero-tariff steps for African exports in Lesotho",
+              "count": 1
+            },
+            {
+              "file": "32",
+              "title": "Wang Yi reaffirms China's support for Somalia",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "胜利",
+        "symbolSize": 27.86,
+        "value": 0.021971,
+        "category": 3,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 12,
+          "pagerank": 0.021971,
+          "community": 3,
+          "community_topic": "隧道 / 天山 / 胜利",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 1,
+          "all_article_ids": [36],
+          "article_files": ["36"],
+          "article_titles": ["长隧短打，五十二个月贯通（创新故事）"],
+          "articles": [
+            {
+              "file": "36",
+              "title": "长隧短打，五十二个月贯通（创新故事）",
+              "count": 13
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "china",
+        "symbolSize": 43.42,
+        "value": 0.05043,
+        "category": 5,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 9,
+          "frequency": 31,
+          "pagerank": 0.05043,
+          "community": 5,
+          "community_topic": "china / wang / africa",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 4,
+          "all_article_ids": [29, 32, 31, 30],
+          "article_files": ["29", "32", "31", "30"],
+          "article_titles": [
+            "FM's Africa visit reaffirms commitment",
+            "Wang Yi reaffirms China's support for Somalia",
+            "China to speed up zero-tariff steps for African exports in Lesotho",
+            "China ready to work with South Africa against law of the jungle"
+          ],
+          "articles": [
+            {
+              "file": "29",
+              "title": "FM's Africa visit reaffirms commitment",
+              "count": 13
+            },
+            {
+              "file": "32",
+              "title": "Wang Yi reaffirms China's support for Somalia",
+              "count": 8
+            },
+            {
+              "file": "31",
+              "title": "China to speed up zero-tariff steps for African exports in Lesotho",
+              "count": 7
+            },
+            {
+              "file": "30",
+              "title": "China ready to work with South Africa against law of the jungle",
+              "count": 6
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "理念",
+        "symbolSize": 22.04,
+        "value": 0.011332,
+        "category": 0,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 18,
+          "pagerank": 0.011332,
+          "community": 0,
+          "community_topic": "现代化 / 绿色 / 世界",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 8,
+          "all_article_ids": [42, 5, 43, 7, 24, 26, 28, 37],
+          "article_files": ["42", "5", "43", "7", "24", "26", "28", "37"],
+          "article_titles": [
+            "“今天的中国，明天的世界”缘何出现",
+            "高质量建设国家生态文明试验区",
+            "“中国为各国发展繁荣提供宝贵机遇”",
+            "“中国行动对促进世界和平发展具有重要意义”",
+            "不贪胜，方致远（人民论坛）",
+            "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+            "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+            "维护全球粮食安全的中国智慧（国际论坛）"
+          ],
+          "articles": [
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 6
+            },
+            {
+              "file": "5",
+              "title": "高质量建设国家生态文明试验区",
+              "count": 4
+            },
+            {
+              "file": "43",
+              "title": "“中国为各国发展繁荣提供宝贵机遇”",
+              "count": 2
+            },
+            {
+              "file": "7",
+              "title": "“中国行动对促进世界和平发展具有重要意义”",
+              "count": 2
+            },
+            {
+              "file": "24",
+              "title": "不贪胜，方致远（人民论坛）",
+              "count": 2
+            },
+            {
+              "file": "26",
+              "title": "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+              "count": 1
+            },
+            {
+              "file": "28",
+              "title": "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+              "count": 1
+            },
+            {
+              "file": "37",
+              "title": "维护全球粮食安全的中国智慧（国际论坛）",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "工作",
+        "symbolSize": 23.44,
+        "value": 0.0139,
+        "category": 2,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 26,
+          "pagerank": 0.0139,
+          "community": 2,
+          "community_topic": "文明 / 生态 / 试验区",
+          "is_priority": false,
+          "is_blacklist": true,
+          "article_count": 4,
+          "all_article_ids": [26, 6, 37, 42],
+          "article_files": ["26", "6", "37", "42"],
+          "article_titles": [
+            "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+            "“中国是我的‘第二故乡’”（缘启中国）",
+            "维护全球粮食安全的中国智慧（国际论坛）",
+            "“今天的中国，明天的世界”缘何出现"
+          ],
+          "articles": [
+            {
+              "file": "26",
+              "title": "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+              "count": 20
+            },
+            {
+              "file": "6",
+              "title": "“中国是我的‘第二故乡’”（缘启中国）",
+              "count": 4
+            },
+            {
+              "file": "37",
+              "title": "维护全球粮食安全的中国智慧（国际论坛）",
+              "count": 4
+            },
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 3
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "中国式",
+        "symbolSize": 25.38,
+        "value": 0.017443,
+        "category": 0,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 14,
+          "pagerank": 0.017443,
+          "community": 0,
+          "community_topic": "现代化 / 绿色 / 世界",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 4,
+          "all_article_ids": [42, 26, 5, 43],
+          "article_files": ["42", "26", "5", "43"],
+          "article_titles": [
+            "“今天的中国，明天的世界”缘何出现",
+            "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+            "高质量建设国家生态文明试验区",
+            "“中国为各国发展繁荣提供宝贵机遇”"
+          ],
+          "articles": [
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 9
+            },
+            {
+              "file": "26",
+              "title": "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+              "count": 2
+            },
+            {
+              "file": "5",
+              "title": "高质量建设国家生态文明试验区",
+              "count": 2
+            },
+            {
+              "file": "43",
+              "title": "“中国为各国发展繁荣提供宝贵机遇”",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "社会主义",
+        "symbolSize": 22.41,
+        "value": 0.012007,
+        "category": 0,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 9,
+          "pagerank": 0.012007,
+          "community": 0,
+          "community_topic": "现代化 / 绿色 / 世界",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 3,
+          "all_article_ids": [26, 5, 42],
+          "article_files": ["26", "5", "42"],
+          "article_titles": [
+            "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+            "高质量建设国家生态文明试验区",
+            "“今天的中国，明天的世界”缘何出现"
+          ],
+          "articles": [
+            {
+              "file": "26",
+              "title": "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+              "count": 6
+            },
+            {
+              "file": "5",
+              "title": "高质量建设国家生态文明试验区",
+              "count": 2
+            },
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "生态",
+        "symbolSize": 34.8,
+        "value": 0.034665,
+        "category": 2,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 5,
+          "frequency": 33,
+          "pagerank": 0.034665,
+          "community": 2,
+          "community_topic": "文明 / 生态 / 试验区",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 6,
+          "all_article_ids": [5, 42, 37, 24, 26, 28],
+          "article_files": ["5", "42", "37", "24", "26", "28"],
+          "article_titles": [
+            "高质量建设国家生态文明试验区",
+            "“今天的中国，明天的世界”缘何出现",
+            "维护全球粮食安全的中国智慧（国际论坛）",
+            "不贪胜，方致远（人民论坛）",
+            "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+            "从历史中汲取智慧，在合作中扩大共识（大使随笔）"
+          ],
+          "articles": [
+            {
+              "file": "5",
+              "title": "高质量建设国家生态文明试验区",
+              "count": 47
+            },
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 4
+            },
+            {
+              "file": "37",
+              "title": "维护全球粮食安全的中国智慧（国际论坛）",
+              "count": 2
+            },
+            {
+              "file": "24",
+              "title": "不贪胜，方致远（人民论坛）",
+              "count": 1
+            },
+            {
+              "file": "26",
+              "title": "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+              "count": 1
+            },
+            {
+              "file": "28",
+              "title": "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "wang",
+        "symbolSize": 36.68,
+        "value": 0.038111,
+        "category": 5,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 8,
+          "frequency": 22,
+          "pagerank": 0.038111,
+          "community": 5,
+          "community_topic": "china / wang / africa",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 4,
+          "all_article_ids": [29, 31, 32, 30],
+          "article_files": ["29", "31", "32", "30"],
+          "article_titles": [
+            "FM's Africa visit reaffirms commitment",
+            "China to speed up zero-tariff steps for African exports in Lesotho",
+            "Wang Yi reaffirms China's support for Somalia",
+            "China ready to work with South Africa against law of the jungle"
+          ],
+          "articles": [
+            {
+              "file": "29",
+              "title": "FM's Africa visit reaffirms commitment",
+              "count": 9
+            },
+            {
+              "file": "31",
+              "title": "China to speed up zero-tariff steps for African exports in Lesotho",
+              "count": 6
+            },
+            {
+              "file": "32",
+              "title": "Wang Yi reaffirms China's support for Somalia",
+              "count": 5
+            },
+            {
+              "file": "30",
+              "title": "China ready to work with South Africa against law of the jungle",
+              "count": 4
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "全球",
+        "symbolSize": 32.15,
+        "value": 0.029828,
+        "category": 1,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 33,
+          "pagerank": 0.029828,
+          "community": 1,
+          "community_topic": "全球 / 倡议 / 贡献",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 6,
+          "all_article_ids": [7, 42, 37, 27, 24, 28],
+          "article_files": ["7", "42", "37", "27", "24", "28"],
+          "article_titles": [
+            "“中国行动对促进世界和平发展具有重要意义”",
+            "“今天的中国，明天的世界”缘何出现",
+            "维护全球粮食安全的中国智慧（国际论坛）",
+            "中国记协举办新闻茶座 聚焦百年变局与当前中国外交",
+            "不贪胜，方致远（人民论坛）",
+            "从历史中汲取智慧，在合作中扩大共识（大使随笔）"
+          ],
+          "articles": [
+            {
+              "file": "7",
+              "title": "“中国行动对促进世界和平发展具有重要意义”",
+              "count": 17
+            },
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 12
+            },
+            {
+              "file": "37",
+              "title": "维护全球粮食安全的中国智慧（国际论坛）",
+              "count": 6
+            },
+            {
+              "file": "27",
+              "title": "中国记协举办新闻茶座 聚焦百年变局与当前中国外交",
+              "count": 4
+            },
+            {
+              "file": "24",
+              "title": "不贪胜，方致远（人民论坛）",
+              "count": 2
+            },
+            {
+              "file": "28",
+              "title": "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+              "count": 2
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "中加",
+        "symbolSize": 29.67,
+        "value": 0.025282,
+        "category": 4,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 13,
+          "pagerank": 0.025282,
+          "community": 4,
+          "community_topic": "中加 / 双方 / 历史",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 1,
+          "all_article_ids": [28],
+          "article_files": ["28"],
+          "article_titles": ["从历史中汲取智慧，在合作中扩大共识（大使随笔）"],
+          "articles": [
+            {
+              "file": "28",
+              "title": "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+              "count": 15
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "高质量",
+        "symbolSize": 24.07,
+        "value": 0.015045,
+        "category": 2,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 24,
+          "pagerank": 0.015045,
+          "community": 2,
+          "community_topic": "文明 / 生态 / 试验区",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 4,
+          "all_article_ids": [5, 42, 43, 26],
+          "article_files": ["5", "42", "43", "26"],
+          "article_titles": [
+            "高质量建设国家生态文明试验区",
+            "“今天的中国，明天的世界”缘何出现",
+            "“中国为各国发展繁荣提供宝贵机遇”",
+            "中国共产党第二十届中央纪律检查委员会第五次全体会议公报"
+          ],
+          "articles": [
+            {
+              "file": "5",
+              "title": "高质量建设国家生态文明试验区",
+              "count": 12
+            },
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 5
+            },
+            {
+              "file": "43",
+              "title": "“中国为各国发展繁荣提供宝贵机遇”",
+              "count": 4
+            },
+            {
+              "file": "26",
+              "title": "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+              "count": 4
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "施工",
+        "symbolSize": 23.12,
+        "value": 0.013306,
+        "category": 3,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 14,
+          "pagerank": 0.013306,
+          "community": 3,
+          "community_topic": "隧道 / 天山 / 胜利",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 1,
+          "all_article_ids": [36],
+          "article_files": ["36"],
+          "article_titles": ["长隧短打，五十二个月贯通（创新故事）"],
+          "articles": [
+            {
+              "file": "36",
+              "title": "长隧短打，五十二个月贯通（创新故事）",
+              "count": 17
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "african",
+        "symbolSize": 23.3,
+        "value": 0.013644,
+        "category": 5,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 12,
+          "pagerank": 0.013644,
+          "community": 5,
+          "community_topic": "china / wang / africa",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 4,
+          "all_article_ids": [29, 31, 30, 32],
+          "article_files": ["29", "31", "30", "32"],
+          "article_titles": [
+            "FM's Africa visit reaffirms commitment",
+            "China to speed up zero-tariff steps for African exports in Lesotho",
+            "China ready to work with South Africa against law of the jungle",
+            "Wang Yi reaffirms China's support for Somalia"
+          ],
+          "articles": [
+            {
+              "file": "29",
+              "title": "FM's Africa visit reaffirms commitment",
+              "count": 7
+            },
+            {
+              "file": "31",
+              "title": "China to speed up zero-tariff steps for African exports in Lesotho",
+              "count": 3
+            },
+            {
+              "file": "30",
+              "title": "China ready to work with South Africa against law of the jungle",
+              "count": 2
+            },
+            {
+              "file": "32",
+              "title": "Wang Yi reaffirms China's support for Somalia",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "领域",
+        "symbolSize": 20.21,
+        "value": 0.007984,
+        "category": 0,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 2,
+          "frequency": 15,
+          "pagerank": 0.007984,
+          "community": 0,
+          "community_topic": "现代化 / 绿色 / 世界",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 8,
+          "all_article_ids": [42, 26, 28, 6, 5, 7, 37, 36],
+          "article_files": ["42", "26", "28", "6", "5", "7", "37", "36"],
+          "article_titles": [
+            "“今天的中国，明天的世界”缘何出现",
+            "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+            "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+            "“中国是我的‘第二故乡’”（缘启中国）",
+            "高质量建设国家生态文明试验区",
+            "“中国行动对促进世界和平发展具有重要意义”",
+            "维护全球粮食安全的中国智慧（国际论坛）",
+            "长隧短打，五十二个月贯通（创新故事）"
+          ],
+          "articles": [
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 3
+            },
+            {
+              "file": "26",
+              "title": "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+              "count": 3
+            },
+            {
+              "file": "28",
+              "title": "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+              "count": 3
+            },
+            {
+              "file": "6",
+              "title": "“中国是我的‘第二故乡’”（缘启中国）",
+              "count": 2
+            },
+            {
+              "file": "5",
+              "title": "高质量建设国家生态文明试验区",
+              "count": 2
+            },
+            {
+              "file": "7",
+              "title": "“中国行动对促进世界和平发展具有重要意义”",
+              "count": 1
+            },
+            {
+              "file": "37",
+              "title": "维护全球粮食安全的中国智慧（国际论坛）",
+              "count": 1
+            },
+            {
+              "file": "36",
+              "title": "长隧短打，五十二个月贯通（创新故事）",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "经济",
+        "symbolSize": 21.78,
+        "value": 0.010862,
+        "category": 0,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 2,
+          "frequency": 20,
+          "pagerank": 0.010862,
+          "community": 0,
+          "community_topic": "现代化 / 绿色 / 世界",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 6,
+          "all_article_ids": [42, 5, 6, 37, 28, 43],
+          "article_files": ["42", "5", "6", "37", "28", "43"],
+          "article_titles": [
+            "“今天的中国，明天的世界”缘何出现",
+            "高质量建设国家生态文明试验区",
+            "“中国是我的‘第二故乡’”（缘启中国）",
+            "维护全球粮食安全的中国智慧（国际论坛）",
+            "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+            "“中国为各国发展繁荣提供宝贵机遇”"
+          ],
+          "articles": [
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 5
+            },
+            {
+              "file": "5",
+              "title": "高质量建设国家生态文明试验区",
+              "count": 5
+            },
+            {
+              "file": "6",
+              "title": "“中国是我的‘第二故乡’”（缘启中国）",
+              "count": 4
+            },
+            {
+              "file": "37",
+              "title": "维护全球粮食安全的中国智慧（国际论坛）",
+              "count": 3
+            },
+            {
+              "file": "28",
+              "title": "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+              "count": 2
+            },
+            {
+              "file": "43",
+              "title": "“中国为各国发展繁荣提供宝贵机遇”",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "世界",
+        "symbolSize": 33.85,
+        "value": 0.032931,
+        "category": 0,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 6,
+          "frequency": 41,
+          "pagerank": 0.032931,
+          "community": 0,
+          "community_topic": "现代化 / 绿色 / 世界",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 9,
+          "all_article_ids": [42, 6, 7, 24, 28, 36, 43, 27, 37],
+          "article_files": ["42", "6", "7", "24", "28", "36", "43", "27"],
+          "article_titles": [
+            "“今天的中国，明天的世界”缘何出现",
+            "“中国是我的‘第二故乡’”（缘启中国）",
+            "“中国行动对促进世界和平发展具有重要意义”",
+            "不贪胜，方致远（人民论坛）",
+            "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+            "长隧短打，五十二个月贯通（创新故事）",
+            "“中国为各国发展繁荣提供宝贵机遇”",
+            "中国记协举办新闻茶座 聚焦百年变局与当前中国外交"
+          ],
+          "articles": [
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 24
+            },
+            {
+              "file": "6",
+              "title": "“中国是我的‘第二故乡’”（缘启中国）",
+              "count": 6
+            },
+            {
+              "file": "7",
+              "title": "“中国行动对促进世界和平发展具有重要意义”",
+              "count": 5
+            },
+            {
+              "file": "24",
+              "title": "不贪胜，方致远（人民论坛）",
+              "count": 2
+            },
+            {
+              "file": "28",
+              "title": "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+              "count": 2
+            },
+            {
+              "file": "36",
+              "title": "长隧短打，五十二个月贯通（创新故事）",
+              "count": 2
+            },
+            {
+              "file": "43",
+              "title": "“中国为各国发展繁荣提供宝贵机遇”",
+              "count": 1
+            },
+            {
+              "file": "27",
+              "title": "中国记协举办新闻茶座 聚焦百年变局与当前中国外交",
+              "count": 1
+            }
+          ],
+          "more_article_count": 1
+        }
+      },
+      {
+        "name": "国家",
+        "symbolSize": 26.83,
+        "value": 0.020086,
+        "category": 2,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 4,
+          "frequency": 38,
+          "pagerank": 0.020086,
+          "community": 2,
+          "community_topic": "文明 / 生态 / 试验区",
+          "is_priority": false,
+          "is_blacklist": true,
+          "article_count": 8,
+          "all_article_ids": [5, 6, 42, 26, 43, 7, 28, 37],
+          "article_files": ["5", "6", "42", "26", "43", "7", "28", "37"],
+          "article_titles": [
+            "高质量建设国家生态文明试验区",
+            "“中国是我的‘第二故乡’”（缘启中国）",
+            "“今天的中国，明天的世界”缘何出现",
+            "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+            "“中国为各国发展繁荣提供宝贵机遇”",
+            "“中国行动对促进世界和平发展具有重要意义”",
+            "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+            "维护全球粮食安全的中国智慧（国际论坛）"
+          ],
+          "articles": [
+            {
+              "file": "5",
+              "title": "高质量建设国家生态文明试验区",
+              "count": 21
+            },
+            {
+              "file": "6",
+              "title": "“中国是我的‘第二故乡’”（缘启中国）",
+              "count": 7
+            },
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 5
+            },
+            {
+              "file": "26",
+              "title": "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+              "count": 3
+            },
+            {
+              "file": "43",
+              "title": "“中国为各国发展繁荣提供宝贵机遇”",
+              "count": 2
+            },
+            {
+              "file": "7",
+              "title": "“中国行动对促进世界和平发展具有重要意义”",
+              "count": 2
+            },
+            {
+              "file": "28",
+              "title": "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+              "count": 2
+            },
+            {
+              "file": "37",
+              "title": "维护全球粮食安全的中国智慧（国际论坛）",
+              "count": 2
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "纪检监察",
+        "symbolSize": 21.16,
+        "value": 0.009727,
+        "category": 2,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 2,
+          "frequency": 14,
+          "pagerank": 0.009727,
+          "community": 2,
+          "community_topic": "文明 / 生态 / 试验区",
+          "is_priority": true,
+          "is_blacklist": false,
+          "article_count": 1,
+          "all_article_ids": [26],
+          "article_files": ["26"],
+          "article_titles": ["中国共产党第二十届中央纪律检查委员会第五次全体会议公报"],
+          "articles": [
+            {
+              "file": "26",
+              "title": "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+              "count": 17
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "africa",
+        "symbolSize": 31.11,
+        "value": 0.027918,
+        "category": 5,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 6,
+          "frequency": 19,
+          "pagerank": 0.027918,
+          "community": 5,
+          "community_topic": "china / wang / africa",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 4,
+          "all_article_ids": [29, 30, 31, 32],
+          "article_files": ["29", "30", "31", "32"],
+          "article_titles": [
+            "FM's Africa visit reaffirms commitment",
+            "China ready to work with South Africa against law of the jungle",
+            "China to speed up zero-tariff steps for African exports in Lesotho",
+            "Wang Yi reaffirms China's support for Somalia"
+          ],
+          "articles": [
+            {
+              "file": "29",
+              "title": "FM's Africa visit reaffirms commitment",
+              "count": 13
+            },
+            {
+              "file": "30",
+              "title": "China ready to work with South Africa against law of the jungle",
+              "count": 6
+            },
+            {
+              "file": "31",
+              "title": "China to speed up zero-tariff steps for African exports in Lesotho",
+              "count": 1
+            },
+            {
+              "file": "32",
+              "title": "Wang Yi reaffirms China's support for Somalia",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "said",
+        "symbolSize": 23.62,
+        "value": 0.014228,
+        "category": 5,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 13,
+          "pagerank": 0.014228,
+          "community": 5,
+          "community_topic": "china / wang / africa",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 4,
+          "all_article_ids": [29, 30, 31, 32],
+          "article_files": ["29", "30", "31", "32"],
+          "article_titles": [
+            "FM's Africa visit reaffirms commitment",
+            "China ready to work with South Africa against law of the jungle",
+            "China to speed up zero-tariff steps for African exports in Lesotho",
+            "Wang Yi reaffirms China's support for Somalia"
+          ],
+          "articles": [
+            {
+              "file": "29",
+              "title": "FM's Africa visit reaffirms commitment",
+              "count": 9
+            },
+            {
+              "file": "30",
+              "title": "China ready to work with South Africa against law of the jungle",
+              "count": 2
+            },
+            {
+              "file": "31",
+              "title": "China to speed up zero-tariff steps for African exports in Lesotho",
+              "count": 1
+            },
+            {
+              "file": "32",
+              "title": "Wang Yi reaffirms China's support for Somalia",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "合作",
+        "symbolSize": 26.33,
+        "value": 0.019176,
+        "category": 4,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 2,
+          "frequency": 21,
+          "pagerank": 0.019176,
+          "community": 4,
+          "community_topic": "中加 / 双方 / 历史",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 6,
+          "all_article_ids": [28, 7, 42, 43, 6, 37],
+          "article_files": ["28", "7", "42", "43", "6", "37"],
+          "article_titles": [
+            "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+            "“中国行动对促进世界和平发展具有重要意义”",
+            "“今天的中国，明天的世界”缘何出现",
+            "“中国为各国发展繁荣提供宝贵机遇”",
+            "“中国是我的‘第二故乡’”（缘启中国）",
+            "维护全球粮食安全的中国智慧（国际论坛）"
+          ],
+          "articles": [
+            {
+              "file": "28",
+              "title": "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+              "count": 7
+            },
+            {
+              "file": "7",
+              "title": "“中国行动对促进世界和平发展具有重要意义”",
+              "count": 6
+            },
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 5
+            },
+            {
+              "file": "43",
+              "title": "“中国为各国发展繁荣提供宝贵机遇”",
+              "count": 2
+            },
+            {
+              "file": "6",
+              "title": "“中国是我的‘第二故乡’”（缘启中国）",
+              "count": 2
+            },
+            {
+              "file": "37",
+              "title": "维护全球粮食安全的中国智慧（国际论坛）",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "思想",
+        "symbolSize": 23.1,
+        "value": 0.013271,
+        "category": 0,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 23,
+          "pagerank": 0.013271,
+          "community": 0,
+          "community_topic": "现代化 / 绿色 / 世界",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 4,
+          "all_article_ids": [26, 42, 5, 6],
+          "article_files": ["26", "42", "5", "6"],
+          "article_titles": [
+            "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+            "“今天的中国，明天的世界”缘何出现",
+            "高质量建设国家生态文明试验区",
+            "“中国是我的‘第二故乡’”（缘启中国）"
+          ],
+          "articles": [
+            {
+              "file": "26",
+              "title": "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+              "count": 11
+            },
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 10
+            },
+            {
+              "file": "5",
+              "title": "高质量建设国家生态文明试验区",
+              "count": 4
+            },
+            {
+              "file": "6",
+              "title": "“中国是我的‘第二故乡’”（缘启中国）",
+              "count": 2
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "贡献",
+        "symbolSize": 20.57,
+        "value": 0.008641,
+        "category": 1,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 1,
+          "frequency": 15,
+          "pagerank": 0.008641,
+          "community": 1,
+          "community_topic": "全球 / 倡议 / 贡献",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 6,
+          "all_article_ids": [42, 6, 7, 37, 26, 28],
+          "article_files": ["42", "6", "7", "37", "26", "28"],
+          "article_titles": [
+            "“今天的中国，明天的世界”缘何出现",
+            "“中国是我的‘第二故乡’”（缘启中国）",
+            "“中国行动对促进世界和平发展具有重要意义”",
+            "维护全球粮食安全的中国智慧（国际论坛）",
+            "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+            "从历史中汲取智慧，在合作中扩大共识（大使随笔）"
+          ],
+          "articles": [
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 7
+            },
+            {
+              "file": "6",
+              "title": "“中国是我的‘第二故乡’”（缘启中国）",
+              "count": 2
+            },
+            {
+              "file": "7",
+              "title": "“中国行动对促进世界和平发展具有重要意义”",
+              "count": 2
+            },
+            {
+              "file": "37",
+              "title": "维护全球粮食安全的中国智慧（国际论坛）",
+              "count": 2
+            },
+            {
+              "file": "26",
+              "title": "中国共产党第二十届中央纪律检查委员会第五次全体会议公报",
+              "count": 1
+            },
+            {
+              "file": "28",
+              "title": "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      },
+      {
+        "name": "国际",
+        "symbolSize": 23.24,
+        "value": 0.013527,
+        "category": 0,
+        "draggable": true,
+        "label": {
+          "show": true,
+          "fontSize": 12
+        },
+        "emphasis": {
+          "focus": "adjacency"
+        },
+        "meta": {
+          "degree": 3,
+          "frequency": 22,
+          "pagerank": 0.013527,
+          "community": 0,
+          "community_topic": "现代化 / 绿色 / 世界",
+          "is_priority": false,
+          "is_blacklist": false,
+          "article_count": 8,
+          "all_article_ids": [6, 42, 7, 27, 43, 24, 25, 28],
+          "article_files": ["6", "42", "7", "27", "43", "24", "25", "28"],
+          "article_titles": [
+            "“中国是我的‘第二故乡’”（缘启中国）",
+            "“今天的中国，明天的世界”缘何出现",
+            "“中国行动对促进世界和平发展具有重要意义”",
+            "中国记协举办新闻茶座 聚焦百年变局与当前中国外交",
+            "“中国为各国发展繁荣提供宝贵机遇”",
+            "不贪胜，方致远（人民论坛）",
+            "中企参建的非洲最大机场开工",
+            "从历史中汲取智慧，在合作中扩大共识（大使随笔）"
+          ],
+          "articles": [
+            {
+              "file": "6",
+              "title": "“中国是我的‘第二故乡’”（缘启中国）",
+              "count": 7
+            },
+            {
+              "file": "42",
+              "title": "“今天的中国，明天的世界”缘何出现",
+              "count": 7
+            },
+            {
+              "file": "7",
+              "title": "“中国行动对促进世界和平发展具有重要意义”",
+              "count": 4
+            },
+            {
+              "file": "27",
+              "title": "中国记协举办新闻茶座 聚焦百年变局与当前中国外交",
+              "count": 3
+            },
+            {
+              "file": "43",
+              "title": "“中国为各国发展繁荣提供宝贵机遇”",
+              "count": 2
+            },
+            {
+              "file": "24",
+              "title": "不贪胜，方致远（人民论坛）",
+              "count": 1
+            },
+            {
+              "file": "25",
+              "title": "中企参建的非洲最大机场开工",
+              "count": 1
+            },
+            {
+              "file": "28",
+              "title": "从历史中汲取智慧，在合作中扩大共识（大使随笔）",
+              "count": 1
+            }
+          ],
+          "more_article_count": 0
+        }
+      }
+    ],
+    "links": [
+      {
+        "source": "绿色",
+        "target": "中国",
+        "value": 5.335,
+        "lineStyle": {
+          "width": 1.41,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 5.335
+        }
+      },
+      {
+        "source": "绿色",
+        "target": "领域",
+        "value": 3.9,
+        "lineStyle": {
+          "width": 1.26,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 3.9
+        }
+      },
+      {
+        "source": "绿色",
+        "target": "经验",
+        "value": 3.36,
+        "lineStyle": {
+          "width": 1.2,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 3.36
+        }
+      },
+      {
+        "source": "绿色",
+        "target": "理念",
+        "value": 2.72,
+        "lineStyle": {
+          "width": 1.13,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 2.72
+        }
+      },
+      {
+        "source": "绿色",
+        "target": "发展",
+        "value": 9.46,
+        "lineStyle": {
+          "width": 1.86,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 9.46
+        }
+      },
+      {
+        "source": "文明",
+        "target": "生态",
+        "value": 22.2,
+        "lineStyle": {
+          "width": 3.23,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 22.2
+        }
+      },
+      {
+        "source": "文明",
+        "target": "高质量",
+        "value": 6.18,
+        "lineStyle": {
+          "width": 1.5,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 6.18
+        }
+      },
+      {
+        "source": "文明",
+        "target": "建设",
+        "value": 9.174,
+        "lineStyle": {
+          "width": 1.83,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 9.174
+        }
+      },
+      {
+        "source": "文明",
+        "target": "试验区",
+        "value": 17.78,
+        "lineStyle": {
+          "width": 2.76,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 17.78
+        }
+      },
+      {
+        "source": "文明",
+        "target": "国家",
+        "value": 9.878,
+        "lineStyle": {
+          "width": 1.9,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 9.878
+        }
+      },
+      {
+        "source": "现代化",
+        "target": "世界",
+        "value": 7.52,
+        "lineStyle": {
+          "width": 1.65,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 7.52
+        }
+      },
+      {
+        "source": "现代化",
+        "target": "中国式",
+        "value": 15.96,
+        "lineStyle": {
+          "width": 2.56,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 15.96
+        }
+      },
+      {
+        "source": "现代化",
+        "target": "发展",
+        "value": 9.669,
+        "lineStyle": {
+          "width": 1.88,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 9.669
+        }
+      },
+      {
+        "source": "现代化",
+        "target": "人民",
+        "value": 3.54,
+        "lineStyle": {
+          "width": 1.22,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 3.54
+        }
+      },
+      {
+        "source": "现代化",
+        "target": "社会主义",
+        "value": 3.54,
+        "lineStyle": {
+          "width": 1.22,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 3.54
+        }
+      },
+      {
+        "source": "现代化",
+        "target": "中国",
+        "value": 7.832,
+        "lineStyle": {
+          "width": 1.68,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 7.832
+        }
+      },
+      {
+        "source": "现代化",
+        "target": "农业",
+        "value": 2.54,
+        "lineStyle": {
+          "width": 1.11,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 2.54
+        }
+      },
+      {
+        "source": "现代化",
+        "target": "人类",
+        "value": 4.08,
+        "lineStyle": {
+          "width": 1.27,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 4.08
+        }
+      },
+      {
+        "source": "隧道",
+        "target": "胜利",
+        "value": 15.06,
+        "lineStyle": {
+          "width": 2.46,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 15.06
+        }
+      },
+      {
+        "source": "隧道",
+        "target": "施工",
+        "value": 8.98,
+        "lineStyle": {
+          "width": 1.8,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 8.98
+        }
+      },
+      {
+        "source": "隧道",
+        "target": "天山",
+        "value": 18.32,
+        "lineStyle": {
+          "width": 2.81,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 18.32
+        }
+      },
+      {
+        "source": "经验",
+        "target": "发展",
+        "value": 3.542,
+        "lineStyle": {
+          "width": 1.22,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 3.542
+        }
+      },
+      {
+        "source": "经验",
+        "target": "中国",
+        "value": 9.273,
+        "lineStyle": {
+          "width": 1.84,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 9.273
+        }
+      },
+      {
+        "source": "双方",
+        "target": "中加",
+        "value": 5.62,
+        "lineStyle": {
+          "width": 1.44,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 5.62
+        }
+      },
+      {
+        "source": "双方",
+        "target": "合作",
+        "value": 5.9,
+        "lineStyle": {
+          "width": 1.47,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 5.9
+        }
+      },
+      {
+        "source": "双方",
+        "target": "历史",
+        "value": 3.08,
+        "lineStyle": {
+          "width": 1.17,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 3.08
+        }
+      },
+      {
+        "source": "cooperation",
+        "target": "africa",
+        "value": 5.62,
+        "lineStyle": {
+          "width": 1.44,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 5.62
+        }
+      },
+      {
+        "source": "cooperation",
+        "target": "china-africa",
+        "value": 3.9,
+        "lineStyle": {
+          "width": 1.26,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 3.9
+        }
+      },
+      {
+        "source": "cooperation",
+        "target": "wang",
+        "value": 4.9,
+        "lineStyle": {
+          "width": 1.36,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 4.9
+        }
+      },
+      {
+        "source": "cooperation",
+        "target": "china",
+        "value": 9.88,
+        "lineStyle": {
+          "width": 1.9,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 9.88
+        }
+      },
+      {
+        "source": "cooperation",
+        "target": "he",
+        "value": 4.54,
+        "lineStyle": {
+          "width": 1.32,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 4.54
+        }
+      },
+      {
+        "source": "建设",
+        "target": "国家",
+        "value": 8.635,
+        "lineStyle": {
+          "width": 1.77,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 8.635
+        }
+      },
+      {
+        "source": "建设",
+        "target": "纪检监察",
+        "value": 4.057,
+        "lineStyle": {
+          "width": 1.27,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 4.057
+        }
+      },
+      {
+        "source": "建设",
+        "target": "生态",
+        "value": 10.318,
+        "lineStyle": {
+          "width": 1.95,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 10.318
+        }
+      },
+      {
+        "source": "建设",
+        "target": "工作",
+        "value": 3.443,
+        "lineStyle": {
+          "width": 1.21,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 3.443
+        }
+      },
+      {
+        "source": "中国",
+        "target": "社会主义",
+        "value": 3.993,
+        "lineStyle": {
+          "width": 1.27,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 3.993
+        }
+      },
+      {
+        "source": "中国",
+        "target": "人民",
+        "value": 4.587,
+        "lineStyle": {
+          "width": 1.33,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 4.587
+        }
+      },
+      {
+        "source": "中国",
+        "target": "全球",
+        "value": 10.725,
+        "lineStyle": {
+          "width": 1.99,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 10.725
+        }
+      },
+      {
+        "source": "中国",
+        "target": "发展",
+        "value": 33.902,
+        "lineStyle": {
+          "width": 4.5,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 33.902
+        }
+      },
+      {
+        "source": "中国",
+        "target": "工作",
+        "value": 6.776,
+        "lineStyle": {
+          "width": 1.57,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 6.776
+        }
+      },
+      {
+        "source": "中国",
+        "target": "理念",
+        "value": 4.939,
+        "lineStyle": {
+          "width": 1.37,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 4.939
+        }
+      },
+      {
+        "source": "中国",
+        "target": "农业",
+        "value": 6.435,
+        "lineStyle": {
+          "width": 1.53,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 6.435
+        }
+      },
+      {
+        "source": "中国",
+        "target": "思想",
+        "value": 7.029,
+        "lineStyle": {
+          "width": 1.59,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 7.029
+        }
+      },
+      {
+        "source": "中国",
+        "target": "国际",
+        "value": 8.173,
+        "lineStyle": {
+          "width": 1.72,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 8.173
+        }
+      },
+      {
+        "source": "中国",
+        "target": "政治",
+        "value": 1.595,
+        "lineStyle": {
+          "width": 1.01,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 1.595
+        }
+      },
+      {
+        "source": "中国",
+        "target": "领域",
+        "value": 3.74,
+        "lineStyle": {
+          "width": 1.24,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 3.74
+        }
+      },
+      {
+        "source": "中国",
+        "target": "世界",
+        "value": 20.295,
+        "lineStyle": {
+          "width": 3.03,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 20.295
+        }
+      },
+      {
+        "source": "中国",
+        "target": "人类",
+        "value": 5.137,
+        "lineStyle": {
+          "width": 1.39,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 5.137
+        }
+      },
+      {
+        "source": "中国",
+        "target": "经济",
+        "value": 5.236,
+        "lineStyle": {
+          "width": 1.4,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 5.236
+        }
+      },
+      {
+        "source": "倡议",
+        "target": "全球",
+        "value": 16.22,
+        "lineStyle": {
+          "width": 2.59,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 16.22
+        }
+      },
+      {
+        "source": "试验区",
+        "target": "生态",
+        "value": 18.32,
+        "lineStyle": {
+          "width": 2.81,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 18.32
+        }
+      },
+      {
+        "source": "试验区",
+        "target": "国家",
+        "value": 9.878,
+        "lineStyle": {
+          "width": 1.9,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 9.878
+        }
+      },
+      {
+        "source": "农业",
+        "target": "发展",
+        "value": 3.344,
+        "lineStyle": {
+          "width": 1.2,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 3.344
+        }
+      },
+      {
+        "source": "somalia",
+        "target": "he",
+        "value": 2.36,
+        "lineStyle": {
+          "width": 1.09,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 2.36
+        }
+      },
+      {
+        "source": "somalia",
+        "target": "wang",
+        "value": 3.9,
+        "lineStyle": {
+          "width": 1.26,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 3.9
+        }
+      },
+      {
+        "source": "somalia",
+        "target": "china",
+        "value": 6.44,
+        "lineStyle": {
+          "width": 1.53,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 6.44
+        }
+      },
+      {
+        "source": "发展",
+        "target": "高质量",
+        "value": 9.713,
+        "lineStyle": {
+          "width": 1.88,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 9.713
+        }
+      },
+      {
+        "source": "发展",
+        "target": "理念",
+        "value": 6.325,
+        "lineStyle": {
+          "width": 1.52,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 6.325
+        }
+      },
+      {
+        "source": "发展",
+        "target": "中国式",
+        "value": 3.641,
+        "lineStyle": {
+          "width": 1.23,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 3.641
+        }
+      },
+      {
+        "source": "发展",
+        "target": "世界",
+        "value": 8.129,
+        "lineStyle": {
+          "width": 1.71,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 8.129
+        }
+      },
+      {
+        "source": "发展",
+        "target": "经济",
+        "value": 8.426,
+        "lineStyle": {
+          "width": 1.74,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 8.426
+        }
+      },
+      {
+        "source": "天山",
+        "target": "施工",
+        "value": 5.8,
+        "lineStyle": {
+          "width": 1.46,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 5.8
+        }
+      },
+      {
+        "source": "天山",
+        "target": "胜利",
+        "value": 15.42,
+        "lineStyle": {
+          "width": 2.5,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 15.42
+        }
+      },
+      {
+        "source": "人民",
+        "target": "世界",
+        "value": 3.9,
+        "lineStyle": {
+          "width": 1.26,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 3.9
+        }
+      },
+      {
+        "source": "历史",
+        "target": "中加",
+        "value": 3.54,
+        "lineStyle": {
+          "width": 1.22,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 3.54
+        }
+      },
+      {
+        "source": "政治",
+        "target": "思想",
+        "value": 1.54,
+        "lineStyle": {
+          "width": 1.0,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 1.54
+        }
+      },
+      {
+        "source": "政治",
+        "target": "国际",
+        "value": 2.9,
+        "lineStyle": {
+          "width": 1.15,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 2.9
+        }
+      },
+      {
+        "source": "lesotho",
+        "target": "he",
+        "value": 2.9,
+        "lineStyle": {
+          "width": 1.15,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 2.9
+        }
+      },
+      {
+        "source": "lesotho",
+        "target": "wang",
+        "value": 5.9,
+        "lineStyle": {
+          "width": 1.47,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 5.9
+        }
+      },
+      {
+        "source": "lesotho",
+        "target": "china",
+        "value": 6.44,
+        "lineStyle": {
+          "width": 1.53,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 6.44
+        }
+      },
+      {
+        "source": "he",
+        "target": "china",
+        "value": 8.8,
+        "lineStyle": {
+          "width": 1.79,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 8.8
+        }
+      },
+      {
+        "source": "he",
+        "target": "africa",
+        "value": 5.26,
+        "lineStyle": {
+          "width": 1.4,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 5.26
+        }
+      },
+      {
+        "source": "china-africa",
+        "target": "wang",
+        "value": 7.62,
+        "lineStyle": {
+          "width": 1.66,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 7.62
+        }
+      },
+      {
+        "source": "china-africa",
+        "target": "china",
+        "value": 4.08,
+        "lineStyle": {
+          "width": 1.27,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 4.08
+        }
+      },
+      {
+        "source": "胜利",
+        "target": "施工",
+        "value": 3.9,
+        "lineStyle": {
+          "width": 1.26,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 3.9
+        }
+      },
+      {
+        "source": "china",
+        "target": "said",
+        "value": 5.44,
+        "lineStyle": {
+          "width": 1.42,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 5.44
+        }
+      },
+      {
+        "source": "china",
+        "target": "africa",
+        "value": 14.42,
+        "lineStyle": {
+          "width": 2.39,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 14.42
+        }
+      },
+      {
+        "source": "china",
+        "target": "african",
+        "value": 7.44,
+        "lineStyle": {
+          "width": 1.64,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 7.44
+        }
+      },
+      {
+        "source": "china",
+        "target": "wang",
+        "value": 13.06,
+        "lineStyle": {
+          "width": 2.25,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 13.06
+        }
+      },
+      {
+        "source": "工作",
+        "target": "纪检监察",
+        "value": 6.119,
+        "lineStyle": {
+          "width": 1.5,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 6.119
+        }
+      },
+      {
+        "source": "中国式",
+        "target": "世界",
+        "value": 5.26,
+        "lineStyle": {
+          "width": 1.4,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 5.26
+        }
+      },
+      {
+        "source": "社会主义",
+        "target": "思想",
+        "value": 5.44,
+        "lineStyle": {
+          "width": 1.42,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 5.44
+        }
+      },
+      {
+        "source": "生态",
+        "target": "高质量",
+        "value": 9.34,
+        "lineStyle": {
+          "width": 1.84,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 9.34
+        }
+      },
+      {
+        "source": "生态",
+        "target": "国家",
+        "value": 9.878,
+        "lineStyle": {
+          "width": 1.9,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 9.878
+        }
+      },
+      {
+        "source": "wang",
+        "target": "african",
+        "value": 7.98,
+        "lineStyle": {
+          "width": 1.7,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 7.98
+        }
+      },
+      {
+        "source": "wang",
+        "target": "africa",
+        "value": 6.08,
+        "lineStyle": {
+          "width": 1.49,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 6.08
+        }
+      },
+      {
+        "source": "wang",
+        "target": "said",
+        "value": 6.44,
+        "lineStyle": {
+          "width": 1.53,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 6.44
+        }
+      },
+      {
+        "source": "全球",
+        "target": "贡献",
+        "value": 7.26,
+        "lineStyle": {
+          "width": 1.62,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 7.26
+        }
+      },
+      {
+        "source": "中加",
+        "target": "合作",
+        "value": 3.72,
+        "lineStyle": {
+          "width": 1.24,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 3.72
+        }
+      },
+      {
+        "source": "african",
+        "target": "africa",
+        "value": 2.72,
+        "lineStyle": {
+          "width": 1.13,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 2.72
+        }
+      },
+      {
+        "source": "世界",
+        "target": "国际",
+        "value": 4.26,
+        "lineStyle": {
+          "width": 1.29,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 4.26
+        }
+      },
+      {
+        "source": "africa",
+        "target": "said",
+        "value": 7.26,
+        "lineStyle": {
+          "width": 1.62,
+          "opacity": 0.38
+        },
+        "meta": {
+          "weight": 7.26
+        }
+      }
+    ],
+    "categories": [
+      {
+        "name": "现代化 / 绿色 / 世界"
+      },
+      {
+        "name": "全球 / 倡议 / 贡献"
+      },
+      {
+        "name": "文明 / 生态 / 试验区"
+      },
+      {
+        "name": "隧道 / 天山 / 胜利"
+      },
+      {
+        "name": "中加 / 双方 / 历史"
+      },
+      {
+        "name": "china / wang / africa"
+      }
+    ],
+    "summary": {
+      "nodes": 277,
+      "edges": 1455,
+      "density": 0.038063,
+      "avg_clustering": 0.5093,
+      "connected_components": 39,
+      "largest_component_size": 235,
+      "avg_degree": 10.5054,
+      "detected_domain": "general",
+      "modularity": 0.537874
+    },
+    "community_keywords": {
+      "0": ["隧道", "天山", "施工", "胜利", "环境"],
+      "1": ["geopolitics"],
+      "2": ["生态", "建设", "高质量", "文明", "国家"],
+      "3": ["姚前"],
+      "4": ["文化产业"],
+      "5": ["中国", "发展", "世界", "现代化", "经济"],
+      "6": ["同位素"],
+      "7": ["系统"],
+      "8": ["全球", "合作", "国际", "中加", "倡议"],
+      "9": ["中国围棋协会"],
+      "10": ["聂卫平"],
+      "11": ["埃塞俄比亚", "黄俊", "亚的斯亚贝巴", "黄炜鑫", "内罗毕"],
+      "12": ["北京", "魏贺", "中国记协", "茶座", "张晓东"],
+      "13": ["图说"],
+      "14": ["纪检监察", "政治", "工作", "社会主义", "时期"],
+      "15": ["家人"],
+      "16": ["爷爷", "提子"],
+      "17": ["china", "wang", "africa", "he", "african"],
+      "18": ["donald trump"],
+      "19": ["伊朗"],
+      "20": ["李勇"],
+      "21": ["枢纽"],
+      "22": ["new energy vehicle"],
+      "23": ["机场"],
+      "24": ["航空"],
+      "25": ["路桥", "北京城"],
+      "26": ["国际关系学院"],
+      "27": ["中央纪委国家监委"],
+      "28": ["变局"],
+      "29": ["外交"],
+      "30": ["主题", "文件", "稳定性"],
+      "31": ["公平正义"],
+      "32": ["green development"],
+      "33": ["security"],
+      "34": ["短时间", "学校", "建筑"],
+      "35": ["牙克石"],
+      "36": ["月球"],
+      "37": ["discipline inspection"],
+      "38": ["格陵兰岛"],
+      "39": ["特朗普"],
+      "40": ["新能源汽车"],
+      "41": ["trump"],
+      "42": ["数字经济"],
+      "43": ["国际关系"],
+      "44": ["united states"],
+      "45": ["electric vehicle"],
+      "46": ["专案组"]
+    },
+    "community_topics": {
+      "0": "现代化 / 绿色 / 世界",
+      "1": "全球 / 倡议 / 贡献",
+      "2": "文明 / 生态 / 试验区",
+      "3": "隧道 / 天山 / 胜利",
+      "4": "中加 / 双方 / 历史",
+      "5": "china / wang / africa"
+    }
+  },
+  "message": null,
+  "article_ids": [5, 6, 7, 24, 25, 26, 27, 28, 29, 30, 31, 32, 36, 37, 42, 43]
+}

@@ -1,0 +1,638 @@
+{
+  "nodes": [
+    {
+      "id": 2,
+      "title": "促进规范人工智能深度融入健康服务（政策速递）",
+      "cluster": 1,
+      "x": -7.116543292999268,
+      "y": -3.4623031616210938,
+      "content": "　　北京市海淀区花园路社区卫生服务中心，门诊大厅的“数字医生”交互屏吸引不少居民驻足。\n\n　　“我头很疼”“您最近有没有压力大？睡不好？我教您几个放松的动作”……问答中，基于人工智能医疗大模型开发的“数字医生”为居民提供了个性化健康管理建议。\n\n　　辅助诊疗、处方审核等智能应用，让基层医生有了帮手；上传舌诊照片，中医智能诊断设备可辨识患者健康状态……近年来，人工智能广泛应用于医学影像诊断、临床决策支持、慢病管理等多个医疗领域场景。“促进人工智能在医疗卫生领域的规范应用，不断丰富应用场景，提升服务能力，保障服务安全，优化资源配置，更好满足人民群众日益增长的健康服务需求。”国家卫生健康委有关负责人介绍。\n\n　　为推动新一代人工智能深度赋能卫生健康行业高质量发展，5部门发布《关于促进和规范“人工智能+医疗卫生”应用发展的实施意见》，提出“人工智能+医疗卫生”发展的时间表：到2030年，基层诊疗智能辅助应用基本实现全覆盖，推动实现二级以上医院普遍开展医学影像智能辅助诊断、临床诊疗智能辅助决策等人工智能技术应用，“人工智能+医疗卫生”应用标准规范体系基本完善，建成一批全球领先的科技创新和人才培养..."
+    },
+    {
+      "id": 3,
+      "title": "聚类分析建设.docx",
+      "cluster": 1,
+      "x": -2.1434433460235596,
+      "y": -5.983567714691162,
+      "content": "　　项目建设方案：基于文本挖掘的聚类分析模块\n\n　　参考文献：臧砚卿. (2023). 基于文本挖掘的新闻分类与聚类研究. 南京邮电大学.\n\n　　应用场景：重点文科实验室数据支撑平台 - 聚类分析板块\n\n　　当前进度：爬虫已完成 $\\rightarrow$ 正在进行聚类算法与可视化开发\n\n　　第一部分：论文核心方法论总结 (基于臧砚卿论文)\n\n　　针对你手中的算法论文，我们需要剥离掉“分类”部分，只提取对你当前项目有用的“聚类”逻辑。\n\n1. What: 这篇文章在聚类方面干了什么?\n\n　　文章提出了一种改进的文本聚类算法，利用深度学习模型（如BERT/Word2Vec）将新闻文本转化为高维向量，并结合降维技术和聚类算法（如K-Means或改进的密度聚类），实现了对海量无标签新闻数据的自动分组和话题发现。\n\n2. Why: 为什么要做这个? (Gap)\n\n　　传统痛点：以前的方法（如TF-IDF + K-Means）只统计词频，不懂语义。比如“苹果”和“iPhone”在字面上没关系，但语义上是一类的。传统方法会把它们分到不同组。\n\n　　高维灾难：文本数据维度太高（几万个词），直接聚类计..."
+    },
+    {
+      "id": 4,
+      "title": "国务院任免国家工作人员",
+      "cluster": 2,
+      "x": -2.538142442703247,
+      "y": 11.253458023071289,
+      "content": "　　新华社北京11月26日电 国务院任免国家工作人员。\n\n　　任命沈阳为国家民族事务委员会副主任；任命秦禾为国家宗教事务局副局长；任命仇保利为国家移民管理局（中华人民共和国出入境管理局）副局长；任命宋功德为国家保密局局长；任命刘昌胜为重庆大学校长（副部长级）。\n\n　　免去李兆宗的国家保密局局长职务；免去史英立的国家保密局副局长职务。\n\n《 人民日报 》（ 2025年11月27日 04 版）..."
+    },
+    {
+      "id": 9,
+      "title": "“中国永远是她精神上的故乡”",
+      "cluster": 1,
+      "x": -5.475843906402588,
+      "y": -6.1347880363464355,
+      "content": "　　用流利的外语协助打通物资转运通道，积极向国际社会宣传中国共产党的抗日主张，协助八路军办事处开展统一战线工作，深入晋察冀边区考察医疗卫生状况……在中国最艰难的岁月里，安娜利泽·施瓦茨——这位中文名叫“王安娜”的德国女子选择与中国人民并肩作战，她的经历不仅写进了中国抗战史，也写进了世界反法西斯战争的共同记忆。\n\n　　“母亲非常感谢中国。能在人生最好的岁月从事这么有意义的工作，她感到不枉此生。”近日，王安娜之子王黎明接受本报记者专访，回顾王安娜在中国抗战中的非凡经历。采访时，王黎明的面前摆放着王安娜的回忆录《中国——我的第二故乡》《嫁给革命的中国》。\n\n1907年，王安娜出生于德国西普鲁士一个农民家庭。20世纪30年代，在柏林上大学的她敏锐察觉到纳粹政权的邪恶本质，因反对法西斯主义两次被捕。在柏林，王安娜结识了来自中国的革命青年王炳南，两人在反法西斯斗争中理念相投，结为伴侣。1936年，王炳南接到中共中央指示回国，王安娜毅然决定随他前往中国。\n\n在中国，王安娜热情投入支援抗战的工作。她以中国红十字会会员等身份，开展对伤员和难民的救援活动，还在中国抗战的对外宣传方面做了大量工作，得到周恩来..."
+    },
+    {
+      "id": 10,
+      "title": "“为科特迪瓦能源转型和经济增长作出重要贡献”",
+      "cluster": 1,
+      "x": -7.0313639640808105,
+      "y": -3.8109068870544434,
+      "content": "　　在科特迪瓦西南部的萨桑德拉河上，一道绵延4.2公里的水坝横亘在河面上。水坝中央坐落着一栋灰白色调的发电厂房，伴随发电机组的轰鸣声，清洁电力源源不断地被送出。这座崭新的水电站是由中国电力建设集团（以下简称“中国电建”）承建的格西波—波波里水电站（以下简称“波波里水电站”）。\n\n近年来，中国电建积极参与萨桑德拉河流域梯级开发，建造多个水电站项目，不仅满足当地日益增长的电力需求，推动绿色转型，还培养了一批优秀的水电技术人才，为当地经济社会发展提供助力。\n\n满足电力需求，改善能源结构\n\n　　萨桑德拉河流域的梯级开发承载着科特迪瓦民众近半个世纪的期盼。\n\n　　早在上世纪70年代，科特迪瓦政府就提出在萨桑德拉河流域开发水电的构想，但种种原因导致这一规划迟迟未能付诸实践。中国电建的到来改变了这一局面。2017年11月，总装机容量达275兆瓦的苏布雷水电站建成投运，实现了科特迪瓦人民长久以来的梦想。2018年，中国与科特迪瓦建交35周年之际，苏布雷水电站作为中科务实合作的标志性工程，被印到科特迪瓦的纪念邮票上。票面上，苏布雷水电站大坝巍然耸立，湍急的水流从闸口倾泻而出。截至目前，该水电站已累计发电..."
+    },
+    {
+      "id": 11,
+      "title": "“为维护世界和平贡献中国智慧、中国方案”",
+      "cluster": 1,
+      "x": -7.57672643661499,
+      "y": -4.757536888122559,
+      "content": "　　巴勒斯坦人民斗争阵线总书记马吉达拉尼在接受本报记者采访时表示，作为联合国安理会常任理事国，中国始终坚持不干涉内政原则，建设性参与解决国际热点问题。长期以来，中方一贯支持各国人民自主探索发展道路，支持中东国家团结协作解决地区安全问题。在中国共产党领导下，中国取得举世瞩目的发展成就，并努力促进全球公平正义，推动世界和平与发展。\n\n　　马吉达拉尼曾赴北京参加巴勒斯坦各派内部和解对话。他高度赞赏中方在巴勒斯坦问题上秉持的公道正义立场。他表示，巴勒斯坦14个派别共同签署的《北京宣言》具有重要意义，是推动解决巴勒斯坦问题、实现中东和平稳定的重要一步。“中国始终坚持正义立场，支持巴勒斯坦成为联合国正式会员国，支持恢复巴勒斯坦民族合法权利。中国在解决巴勒斯坦问题等国际事务上发挥着日益重要的作用，为维护世界和平贡献中国智慧、中国方案。”马吉达拉尼说，期望国际社会根据中方提出的“三步走”倡议，制定落实“两国方案”的具体时间表和路线图，推动巴勒斯坦问题全面、公正、持久解决。\n\n　　马吉达拉尼曾多次访问中国，见证了中国在全面深化改革开放进程中取得的辉煌成就。“在中国共产党领导下，中国在诸多领域取得巨大进步..."
+    },
+    {
+      "id": 12,
+      "title": "民航国际客货运量同比增速均超20%",
+      "cluster": 3,
+      "x": -7.579379558563232,
+      "y": 6.1362504959106445,
+      "content": "　　本报北京11月25日电 （记者邱超奕）记者从中国民航局获悉：10月，我国民航国内航线完成旅客运输量6084.5万人次，同比增长4.4%；国际航线完成旅客运输量699.0万人次，同比增长20.4%。货运方面，国内航线完成货邮运输量51.8万吨，同比增长8.1%；国际航线完成货邮运输量39.9万吨，同比增长21.0%。\n\n10月，我国民航运输规模增势良好，共完成运输总周转量146.0亿吨公里、旅客运输量6783.5万人次、货邮运输量91.7万吨，同比分别增长10.8%、5.8%、13.4%。\n\n《 人民日报 》（ 2025年11月26日 01 版）..."
+    },
+    {
+      "id": 13,
+      "title": "China to maintain pressure on Japan over PM's Taiwan comments",
+      "cluster": 0,
+      "x": 9.163820266723633,
+      "y": 0.561555802822113,
+      "content": "China has lodged, and will continue to lodge, strong representations with Japan, urging it to retract Prime Minister Sanae Takaichi's erroneous remarks concerning China's Taiwan region, Foreign Ministry spokeswoman Mao Ning said on Monday.\n\nAt a regular news conference, Mao urged the Japanese side to immediately reflect on its wrongdoing.\n\nHer comments came following reports that Masaaki Kanai, an official from Japan's Ministry of Foreign Affairs, has arrived in China and is expected to meet wit..."
+    },
+    {
+      "id": 14,
+      "title": "China, US teams have in-depth, candid discussion",
+      "cluster": 0,
+      "x": 9.616461753845215,
+      "y": 0.2742352783679962,
+      "content": "KUALA LUMPUR -- The trade and economic teams of China and the United States held in-depth and candid discussion over important topics of respective concerns, a senior Chinese official said here on Sunday.\n\nLi Chenggang, China international trade representative with the Ministry of Commerce and vice minister of commerce, made the remarks when briefing the press following the new round of China-U.S. economic and trade talks.\n\nThe talks covered issues of respective concerns, including export contro..."
+    },
+    {
+      "id": 15,
+      "title": "Commerce minister urges US to increase areas of cooperation",
+      "cluster": 0,
+      "x": 9.6466646194458,
+      "y": -0.0640961229801178,
+      "content": "China's top commerce official expressed concern about several issues during a meeting in Beijing on Thursday with David Perdue, the United States ambassador to China.\n\nCommerce Minister Wang Wentao discussed unilateral US tariffs, export controls, two-way investment restrictions, visa reviews, and restrictive clauses in economic and trade agreements with third parties during the meeting.\n\nWang also spoke about China's position on Nexperia, a Chinese-owned semiconductor company based in the Nethe..."
+    },
+    {
+      "id": 16,
+      "title": "Former envoy pushes Sino-EU cooperation on climate change",
+      "cluster": 0,
+      "x": 8.531583786010742,
+      "y": -0.5936434268951416,
+      "content": "China's former special climate envoy Xie Zhenhua has emphasized the broad consensus between China and the European Union on jointly addressing the climate crisis, saying China is ready to deepen cooperation with the EU on tackling climate change and promoting green transitions in developing countries.\n\nHe made the remarks on Thursday at an open forum of the 2025 Annual General Meeting of the China Council for International Cooperation on Environment and Development.\n\nXie said 2025 will be a year..."
+    },
+    {
+      "id": 17,
+      "title": "Outcomes of fifth round of trade talks",
+      "cluster": 0,
+      "x": 9.114194869995117,
+      "y": -0.8343441486358643,
+      "content": "The Ministry of Commerce unveiled on Thursday the outcomes achieved by China and the United States during the economic and trade consultations in Kuala Lumpur, Malaysia, last weekend.\n\n・ The US will cancel the 10-percent so-called \"fentanyl tariffs\", and suspend, for another year, the 24-percent reciprocal tariffs levied on Chinese goods, including goods from the Hong Kong Special Administrative Region and the Macao Special Administrative Region.\n\nChina will make corresponding adjustments to its..."
+    },
+    {
+      "id": 18,
+      "title": "Partnership fuels Africa's digital leap",
+      "cluster": 0,
+      "x": 8.258991241455078,
+      "y": -0.8398423194885254,
+      "content": "As Africa pushes to bridge its digital divide, policymakers and technology leaders said deepening technology cooperation with China is accelerating the continent's digital transformation — from affordable smartphones to expanding broadband networks and skills development.\n\nWith the continent's digital economy projected to reach $712 billion by 2050, according to the World Bank, policymakers and experts said partnerships with China in technology and innovation are proving vital to closing the con..."
+    },
+    {
+      "id": 19,
+      "title": "Premier calls for efforts to enhance China-US ties",
+      "cluster": 0,
+      "x": 8.364492416381836,
+      "y": 0.06152890622615814,
+      "content": "Premier Li Qiang has underlined the need for Beijing and Washington to find the right way to get along with each other and strive to achieve common prosperity through mutual success.\n\nLi made the remarks in New York on Thursday when meeting with friendly organizations in the United States, including representatives from the US-China Business Council, the National Committee on US-China Relations, the US Chamber of Commerce and the Council on Foreign Relations, as well as scholars and business lea..."
+    },
+    {
+      "id": 20,
+      "title": "全国市场监管系统食品安全抽检不合格率为2.74%",
+      "cluster": 4,
+      "x": -6.357821464538574,
+      "y": 5.360683917999268,
+      "content": "据介绍，食品安全抽检主要以发现问题为目标，聚焦三大重点：把“孩子吃的”作为关注的重点，对在产婴幼儿配方食品生产企业实现100%抽检全覆盖，每个月都抽检全部在产的婴幼儿配方食品企业；把“有问题的”作为抽检的重点，将今年重点整治的校园食品、农村假冒伪劣食品、食品添加剂滥用以及食用植物油等突出问题，作为抽检监测的重点；把“说不准的”作为工作重点，开展直播带货、生鲜电商、餐饮外卖等专项抽检，对掺杂掺假、以假充真等社会高度关注的问题，加大风险监测力度。\n\n《 人民日报 》（ 2025年11月26日 06 版）..."
+    },
+    {
+      "id": 21,
+      "title": "动向极其危险，国际社会需高度警惕",
+      "cluster": 1,
+      "x": -8.791393280029297,
+      "y": -1.1369904279708862,
+      "content": "　　据新华社北京11月24日电 （记者袁睿、刘杨）外交部发言人毛宁24日在例行记者会上回答日方将在与中国台湾邻近的西南诸岛部署进攻性武器的提问时表示，此举刻意制造地区紧张、挑动军事对立。联系到日本首相高市早苗涉台错误言论，这一动向极其危险，需要引起周边国家及国际社会高度警惕。\n\n毛宁说，《波茨坦公告》明确规定日本“禁止重新武装”，日本和平宪法也确立“专守防卫”原则。然而令人警惕的是，日本近年来大幅调整安保政策，逐年增加防卫预算，放宽武器出口限制，谋求发展进攻性武器，图谋放弃“无核三原则”。“日本右翼势力正在极力突破和平宪法的束缚，在穷兵黩武的道路上越走越远，把日本和地区引向灾祸。”\n\n毛宁表示，今年是中国人民抗日战争胜利80周年，也是台湾光复80周年。中方绝不允许日本右翼势力开历史倒车，绝不允许外部势力染指中国台湾地区，绝不允许日本军国主义死灰复燃。中方有决心、有能力捍卫国家领土主权。\n\n《 人民日报 》（ 2025年11月25日 03 版）..."
+    },
+    {
+      "id": 22,
+      "title": "多部门全力支持香港特区政府做好应对处置后续工作",
+      "cluster": 3,
+      "x": -9.337854385375977,
+      "y": 6.708730697631836,
+      "content": "　　本报北京11月29日电 为妥善做好香港大埔火灾应对处置后续工作，按照中央港澳办统筹安排，针对香港特区政府有关需求，国家防灾减灾救灾委员会办公室、应急管理部11月29日启动应急物资政社协同保障机制，协调应急关爱基金会以及阿里、韩红、壹基金、爱德、字节跳动等基金会，向香港特区政府紧急提供便携式户外充电站、承重搬运机、呼吸器等应急装备物资，全力支持香港特区政府做好应对处置后续工作。\n\n此外，根据香港消防处需求，国家消防救援局在前期已援助照明无人机、双光侦察无人机、外骨骼机械装备等应急装备物资基础上，再次向香港特区政府提供防护靴等物资支持。\n\n　　国家金融监督管理总局29日发布通知，要求银行业保险业做好香港大埔火灾金融保障服务有关工作。各相关保险机构应按照“应赔尽赔、能赔快赔、合理预赔”原则，简化手续，优化流程，体现保险温度和理赔速度，及时为受灾客户办理理赔等手续。通知要求强化科技保障，建立捐赠绿色通道，在符合监管要求的情况下简化审核材料，方便广大企业和各界人士捐赠，确保捐赠资金零延时到账。通知还要求在港中资银行加大金融服务力度，结合受影响客户的实际情况，酌情提供延迟还款等安排，大力支持灾..."
+    },
+    {
+      "id": 23,
+      "title": "China, US to start trade talks in Kuala Lumpur",
+      "cluster": 0,
+      "x": 8.926260948181152,
+      "y": 1.1333714723587036,
+      "content": "China and the United States will kick off a fresh round of trade talks in Kuala Lumpur, Malaysia, on Saturday. Reporters are on the scene to bring you the details as they come.\n\nMost Viewed in 24 Hours..."
+    },
+    {
+      "id": 35,
+      "title": "“中国始终是推动全球发展的坚定行动派”",
+      "cluster": 1,
+      "x": -7.673956871032715,
+      "y": -3.8717916011810303,
+      "content": "　　由中国国际发展知识中心撰写的《全球发展报告2025》日前在京发布。该报告以“携手为全球发展注入稳定性和确定性”为主题，诠释全球发展面临的不稳定、不确定性因素，提出推动全球稳定与可持续发展的总体思路与具体路径。参加发布会的国际人士表示，《全球发展报告2025》聚焦分析全球发展面临的重大挑战与机遇，为共同和可持续发展寻找可行方案。\n\n“携手世界实现有韧性、普惠包容的发展”\n\n　　发布全球发展报告是中方落实全球发展倡议的一项重要举措。此次是主办方第四次发布此年度报告。《全球发展报告2025》指出，2024年全球歧视性贸易壁垒数量超过1200项，冲击全球经济增长和经贸秩序。同时，多边机制权威性和效能减弱，局部冲突延宕，世界面临退回丛林法则的风险。\n\n　　印度“新南亚论坛”创始人苏廷德拉·库尔卡尼表示，这份报告清晰地告诉世人：当今世界战争与冲突频仍，贫困与饥饿问题依旧在世界各处蔓延，全球发展合作面临新的挑战。“这进一步彰显了习近平主席提出的全球发展倡议的重要性。中国始终是推动全球发展的坚定行动派，携手世界实现有韧性、普惠包容的发展。”\n\n　　巴西联邦地区经济学家区域理事会主席卢西亚娜·阿西奥..."
+    }
+  ],
+  "clusters": [
+    {
+      "id": 0,
+      "name": "国际关系 - china",
+      "keywords": [
+        {
+          "name": "the",
+          "value": 0.5265026693185777
+        },
+        {
+          "name": "and",
+          "value": 0.34356764985554
+        },
+        {
+          "name": "of",
+          "value": 0.2643277461431082
+        },
+        {
+          "name": "to",
+          "value": 0.21621115956979636
+        },
+        {
+          "name": "china",
+          "value": 0.21068799954700163
+        },
+        {
+          "name": "on",
+          "value": 0.1842363511499408
+        },
+        {
+          "name": "in",
+          "value": 0.18227763395571198
+        },
+        {
+          "name": "us",
+          "value": 0.11292091839074256
+        },
+        {
+          "name": "trade",
+          "value": 0.11065187960053978
+        },
+        {
+          "name": "said",
+          "value": 0.10705304449624185
+        },
+        {
+          "name": "with",
+          "value": 0.10047390109157289
+        },
+        {
+          "name": "will",
+          "value": 0.09460892127939295
+        },
+        {
+          "name": "as",
+          "value": 0.0891018752718925
+        },
+        {
+          "name": "talks",
+          "value": 0.08871510291877793
+        },
+        {
+          "name": "foreign",
+          "value": 0.08713301014118853
+        },
+        {
+          "name": "for",
+          "value": 0.07972699978822693
+        },
+        {
+          "name": "ministry",
+          "value": 0.07842349067191563
+        },
+        {
+          "name": "hours",
+          "value": 0.07780322064128792
+        },
+        {
+          "name": "viewed",
+          "value": 0.07780322064128792
+        },
+        {
+          "name": "that",
+          "value": 0.07559344027953549
+        }
+      ],
+      "representatives": [
+        {
+          "title": "Commerce minister urges US to increase areas of cooperation",
+          "id": 15
+        },
+        {
+          "title": "China, US teams have in-depth, candid discussion",
+          "id": 14
+        },
+        {
+          "title": "Outcomes of fifth round of trade talks",
+          "id": 17
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "能源建设 - 中国",
+      "keywords": [
+        {
+          "name": "中国",
+          "value": 0.7989829194748403
+        },
+        {
+          "name": "全球",
+          "value": 0.5824131143406184
+        },
+        {
+          "name": "发展",
+          "value": 0.4981797795271091
+        },
+        {
+          "name": "水电站",
+          "value": 0.4610288783456081
+        },
+        {
+          "name": "日本",
+          "value": 0.44367065587686777
+        },
+        {
+          "name": "健康",
+          "value": 0.3563475083542843
+        },
+        {
+          "name": "人工智能",
+          "value": 0.3196665195495185
+        },
+        {
+          "name": "巴勒斯坦",
+          "value": 0.2898550604388656
+        },
+        {
+          "name": "国家",
+          "value": 0.28412484913984215
+        },
+        {
+          "name": "王安娜",
+          "value": 0.2807193597544859
+        },
+        {
+          "name": "应用",
+          "value": 0.2728675239478686
+        },
+        {
+          "name": "智能",
+          "value": 0.2518943792966256
+        },
+        {
+          "name": "推动",
+          "value": 0.2397235936337651
+        },
+        {
+          "name": "科特迪瓦",
+          "value": 0.23642506581826056
+        },
+        {
+          "name": "世界",
+          "value": 0.2364201895577629
+        },
+        {
+          "name": "管理",
+          "value": 0.22271719272142768
+        },
+        {
+          "name": "表示",
+          "value": 0.2174418782655823
+        },
+        {
+          "name": "黎明",
+          "value": 0.21593796904191223
+        },
+        {
+          "name": "吉达",
+          "value": 0.20289854230720591
+        },
+        {
+          "name": "拉尼",
+          "value": 0.20289854230720591
+        }
+      ],
+      "representatives": [
+        {
+          "title": "“中国始终是推动全球发展的坚定行动派”",
+          "id": 35
+        },
+        {
+          "title": "“为维护世界和平贡献中国智慧、中国方案”",
+          "id": 11
+        },
+        {
+          "title": "“中国永远是她精神上的故乡”",
+          "id": 9
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "国际关系 - 国家",
+      "keywords": [
+        {
+          "name": "国家",
+          "value": 0.3343669275452117
+        },
+        {
+          "name": "任命",
+          "value": 0.2786391062876764
+        },
+        {
+          "name": "副局长",
+          "value": 0.16718346377260584
+        },
+        {
+          "name": "保密局",
+          "value": 0.16718346377260584
+        },
+        {
+          "name": "免去",
+          "value": 0.11145564251507056
+        },
+        {
+          "name": "11",
+          "value": 0.11145564251507056
+        },
+        {
+          "name": "局长",
+          "value": 0.11145564251507056
+        },
+        {
+          "name": "职务",
+          "value": 0.11145564251507056
+        },
+        {
+          "name": "管理局",
+          "value": 0.11145564251507056
+        },
+        {
+          "name": "部长级",
+          "value": 0.05572782125753528
+        },
+        {
+          "name": "重庆大学",
+          "value": 0.05572782125753528
+        },
+        {
+          "name": "秦禾",
+          "value": 0.05572782125753528
+        },
+        {
+          "name": "宗教",
+          "value": 0.05572782125753528
+        },
+        {
+          "name": "工作人员",
+          "value": 0.05572782125753528
+        },
+        {
+          "name": "新华社",
+          "value": 0.05572782125753528
+        },
+        {
+          "name": "日电",
+          "value": 0.05572782125753528
+        },
+        {
+          "name": "李兆宗",
+          "value": 0.05572782125753528
+        },
+        {
+          "name": "移民",
+          "value": 0.05572782125753528
+        },
+        {
+          "name": "校长",
+          "value": 0.05572782125753528
+        },
+        {
+          "name": "沈阳",
+          "value": 0.05572782125753528
+        }
+      ],
+      "representatives": [
+        {
+          "title": "国务院任免国家工作人员",
+          "id": 4
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "经济发展 - 运输量",
+      "keywords": [
+        {
+          "name": "运输量",
+          "value": 0.3363317500562626
+        },
+        {
+          "name": "增长",
+          "value": 0.2802764583802188
+        },
+        {
+          "name": "完成",
+          "value": 0.2802764583802188
+        },
+        {
+          "name": "同比",
+          "value": 0.2802764583802188
+        },
+        {
+          "name": "应急",
+          "value": 0.17074995919558253
+        },
+        {
+          "name": "货邮",
+          "value": 0.1681658750281313
+        },
+        {
+          "name": "万吨",
+          "value": 0.1681658750281313
+        },
+        {
+          "name": "万人次",
+          "value": 0.1681658750281313
+        },
+        {
+          "name": "旅客",
+          "value": 0.1681658750281313
+        },
+        {
+          "name": "11",
+          "value": 0.15266160478238247
+        },
+        {
+          "name": "物资",
+          "value": 0.136599967356466
+        },
+        {
+          "name": "要求",
+          "value": 0.136599967356466
+        },
+        {
+          "name": "香港特区政府",
+          "value": 0.136599967356466
+        },
+        {
+          "name": "国内航线",
+          "value": 0.11211058335208753
+        },
+        {
+          "name": "国际",
+          "value": 0.11211058335208753
+        },
+        {
+          "name": "航线",
+          "value": 0.11211058335208753
+        },
+        {
+          "name": "10",
+          "value": 0.11211058335208753
+        },
+        {
+          "name": "我国",
+          "value": 0.11211058335208753
+        },
+        {
+          "name": "民航",
+          "value": 0.11211058335208753
+        },
+        {
+          "name": "运输",
+          "value": 0.11211058335208753
+        }
+      ],
+      "representatives": [
+        {
+          "title": "多部门全力支持香港特区政府做好应对处置后续工作",
+          "id": 22
+        },
+        {
+          "title": "民航国际客货运量同比增速均超20%",
+          "id": 12
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "重点与抽检",
+      "keywords": [
+        {
+          "name": "重点",
+          "value": 0.2721655269759087
+        },
+        {
+          "name": "抽检",
+          "value": 0.2721655269759087
+        },
+        {
+          "name": "食品",
+          "value": 0.22680460581325723
+        },
+        {
+          "name": "作为",
+          "value": 0.18144368465060579
+        },
+        {
+          "name": "问题",
+          "value": 0.18144368465060579
+        },
+        {
+          "name": "关注",
+          "value": 0.09072184232530289
+        },
+        {
+          "name": "企业",
+          "value": 0.09072184232530289
+        },
+        {
+          "name": "婴幼儿",
+          "value": 0.09072184232530289
+        },
+        {
+          "name": "监测",
+          "value": 0.09072184232530289
+        },
+        {
+          "name": "配方",
+          "value": 0.09072184232530289
+        },
+        {
+          "name": "食品安全",
+          "value": 0.045360921162651446
+        },
+        {
+          "name": "直播",
+          "value": 0.045360921162651446
+        },
+        {
+          "name": "目标",
+          "value": 0.045360921162651446
+        },
+        {
+          "name": "突出",
+          "value": 0.045360921162651446
+        },
+        {
+          "name": "社会",
+          "value": 0.045360921162651446
+        },
+        {
+          "name": "聚焦",
+          "value": 0.045360921162651446
+        },
+        {
+          "name": "覆盖",
+          "value": 0.045360921162651446
+        },
+        {
+          "name": "风险",
+          "value": 0.045360921162651446
+        },
+        {
+          "name": "高度",
+          "value": 0.045360921162651446
+        },
+        {
+          "name": "餐饮",
+          "value": 0.045360921162651446
+        }
+      ],
+      "representatives": [
+        {
+          "title": "全国市场监管系统食品安全抽检不合格率为2.74%",
+          "id": 20
+        }
+      ]
+    }
+  ]
+}
